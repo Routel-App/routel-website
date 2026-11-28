@@ -39,7 +39,7 @@ const copy = {
       },
       {
         q: "Is there a discount for founding customers or yearly billing?",
-        a: "Yes. The first 20 companies get 30% off for the first year, and paying yearly gives you one month free.",
+        a: "Yes. The first 20 companies get 30% off for the first year, and paying yearly gives you two months free.",
       },
       {
         q: "Which currencies are supported?",
@@ -82,7 +82,7 @@ const copy = {
       },
       {
         q: "هل يوجد خصم للعملاء المؤسسين أو للدفع السنوي؟",
-        a: "نعم. تحصل أول 20 شركة على خصم 30% في السنة الأولى، ويمنحك الدفع السنوي شهراً مجاناً.",
+        a: "نعم. تحصل أول 20 شركة على خصم 30% في السنة الأولى، ويمنحك الدفع السنوي شهرين مجاناً.",
       },
       {
         q: "ما العملات المدعومة؟",

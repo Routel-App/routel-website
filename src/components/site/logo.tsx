@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 /** Brand colours, sampled from the supplied logo artwork. */
@@ -67,27 +68,22 @@ export function LogoMark({ className }: { className?: string }) {
 }
 
 /**
- * The logo: black letters on light surfaces, the white logo's letters on dark
- * ones. `tagline` sets the product line under the wordmark.
+ * The logo: the supplied lockup (the ROUTEL wordmark over "Logistics & Supply
+ * Chain Platform"), black on light surfaces and white on dark ones. The
+ * lockup carries its own product line, so `tagline` is no longer drawn; the
+ * props stay so callers need not change.
  */
-export function Logo({ className, inverse = false, tagline, taglineClassName }: { className?: string; inverse?: boolean; tagline?: string; taglineClassName?: string }) {
+export function Logo({ className, inverse = false }: { className?: string; inverse?: boolean; tagline?: string; taglineClassName?: string }) {
   return (
-    <span className={cn("inline-flex flex-col items-start", className)} style={{ color: inverse ? LOGO_WHITE : LOGO_BLACK }}>
-      <Wordmark className="h-[22px]" />
-      {tagline ? (
-        <span
-          dir="auto"
-          className={cn(
-            "mt-1 whitespace-nowrap font-semibold leading-none",
-            // Arabic letters must not be spaced out (it breaks their joins).
-            /[\u0600-\u06FF]/.test(tagline) ? "text-[10.5px]" : "text-[9.5px] uppercase tracking-[0.16em]",
-            inverse ? "text-white/60" : "text-fog-500",
-            taglineClassName,
-          )}
-        >
-          {tagline}
-        </span>
-      ) : null}
+    <span className={cn("inline-flex items-center", className)}>
+      <Image
+        src={inverse ? "/brand/routel-logo-white.png" : "/brand/routel-logo-black.png"}
+        alt="ROUTEL – Logistics & Supply Chain Platform"
+        width={2000}
+        height={476}
+        priority
+        className="h-[34px] w-auto"
+      />
     </span>
   );
 }
