@@ -157,7 +157,7 @@ const copy: Record<Locale, Copy> = {
       cta: "Start free",
     },
     founding: { title: "Founding customers", text: "The first 20 companies get 30% off for the first year." },
-    yearly: { title: "Pay yearly", text: "One month free." },
+    yearly: { title: "Pay yearly", text: "Two months free." },
   },
   ar: {
     tiers: [
@@ -274,7 +274,7 @@ const copy: Record<Locale, Copy> = {
       cta: "ابدأ مجاناً",
     },
     founding: { title: "العملاء المؤسسون", text: "تحصل أول 20 شركة على خصم 30% في السنة الأولى." },
-    yearly: { title: "الدفع السنوي", text: "شهر مجاناً." },
+    yearly: { title: "الدفع السنوي", text: "شهران مجاناً." },
   },
 };
 
