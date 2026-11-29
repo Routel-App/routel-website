@@ -22,7 +22,7 @@ const copy: Record<Locale, Copy> = {
     lead: "Traditional freight and logistics software charges implementation fees, is priced high (often per user) and is complicated to use. ROUTEL has no implementation fees and no user limit, and it is simple: you set it up by chat, the rules of the trade are built in, and the AI does the typing under your control. Built for large operations, groups with branches and several companies, and simple enough for a single office.",
     cols: ["", "Traditional systems", "ROUTEL"],
     rows: [
-      { topic: "Prices", them: "High prices, rarely published: you start with a demo and a quote", us: "Published prices, from USD 199 a month, never per shipment" },
+      { topic: "Prices", them: "High prices, rarely published: you start with a demo and a quote", us: "Published prices, from $199 a month, never per shipment" },
       { topic: "Users", them: "Often priced per user, so every new hire adds to the bill", us: "Unlimited users on every paid plan" },
       { topic: "Getting started", them: "Implementation fees before you start", us: "No implementation fees: set up by chat with the AI assistant" },
       { topic: "Data entry", them: "Typed in by hand, or scanned and re-checked", us: "AI reads carrier confirmations, B/Ls, vendor bills and agreements; a person confirms" },
@@ -41,7 +41,7 @@ const copy: Record<Locale, Copy> = {
     lead: "أنظمة الشحن والخدمات اللوجستية التقليدية تتقاضى رسوم تطبيق، وأسعارها مرتفعة (وكثيراً ما تكون لكل مستخدم)، واستخدامها معقد. أما ROUTEL فبلا رسوم تطبيق، وبلا حد للمستخدمين، وبسيط: تجهّزه بالمحادثة، وقواعد المهنة مدمجة فيه، والذكاء الاصطناعي يتولى الكتابة تحت إشرافك. مصمم للعمليات الكبيرة — المجموعات بفروعها وشركاتها — وبسيط بما يكفي لمكتب واحد.",
     cols: ["", "الأنظمة التقليدية", "ROUTEL"],
     rows: [
-      { topic: "الأسعار", them: "أسعار مرتفعة ونادراً ما تُنشر: تبدأ بعرض تجريبي وطلب تسعير", us: "أسعار منشورة، تبدأ من 199 دولاراً شهرياً (⁦⃁ 699⁩)، ولا رسوم على كل شحنة" },
+      { topic: "الأسعار", them: "أسعار مرتفعة ونادراً ما تُنشر: تبدأ بعرض تجريبي وطلب تسعير", us: "أسعار منشورة، تبدأ من ⁦$ 199⁩ شهرياً (⁦⃁ 699⁩)، ولا رسوم على كل شحنة" },
       { topic: "المستخدمون", them: "كثيراً ما تُسعَّر لكل مستخدم، فكل موظف جديد يزيد الفاتورة", us: "بلا حد للمستخدمين في كل الخطط المدفوعة" },
       { topic: "البداية", them: "رسوم تطبيق قبل أن تبدأ", us: "بلا رسوم تطبيق: تجهيز بالمحادثة مع المساعد الذكي" },
       { topic: "إدخال البيانات", them: "يُكتب يدوياً، أو يُمسح ضوئياً ثم يُراجع", us: "الذكاء الاصطناعي يقرأ تأكيدات الناقل والبوالص وفواتير الموردين والاتفاقيات، ويؤكد شخص" },

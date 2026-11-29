@@ -51,7 +51,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "Ask in a sentence. Confirm in one click.",
       text: "The assistant searches route rates, drafts the quotation and the booking, reads the carrier's files, and issues the House B/L and the invoice. Each write waits for a person's confirmation and is logged.",
       prompt: "Quote Jeddah to Shanghai, 2 × 40HC, for Al Noor.",
-      reply: "Quotation Q-27-0431 is ready from the route rate: USD 4,200 ocean freight plus ⃁ 2,500 local charges. Confirm to send it?",
+      reply: "Quotation Q-27-0431 is ready from the route rate: $4,200 ocean freight plus ⃁ 2,500 local charges. Confirm to send it?",
       confirm: true,
       tools: ["search_route_rates", "create_quotation", "create_job", "create_bill_of_lading", "create_invoice_from_charges"],
     },
@@ -191,7 +191,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "The assistant knows every booking's share",
       text: "Each house booking is still a full booking, with its own invoices and House B/L, so the assistant reads and works on it as on any booking: its charges, its profit, its status.",
       prompt: "What's the profit on NXS27000441 after the consolidation costs?",
-      reply: "USD 412.33: revenue USD 1,549.00, cost USD 1,136.67 from its 11.0 CBM share of the ocean freight.",
+      reply: "$412.33: revenue $1,549.00, cost $1,136.67 from its 11.0 CBM share of the ocean freight.",
       tools: ["get_job_charges"],
     },
     versus: [
@@ -344,7 +344,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     faqs: [
       { q: "Is NVOCC available today?", a: "Yes. It opens per company from its business activities. The electronic B/L waits on an agreement with a certified platform." },
       { q: "Will it change how our forwarding works?", a: "No. New modules are off by default and open per company from its business activities; existing work stays as it is." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at $899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -548,7 +548,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     ],
     faqs: [
       { q: "Which countries?", a: "Saudi Arabia, Malaysia and Indonesia together, with each country's manifest format, port fees, currency and tax as settings." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at $899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -616,7 +616,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     faqs: [
       { q: "Is it available today?", a: "Yes: the clearance file, the commercial invoice read with AI, HS code suggestions the broker confirms, and duty and VAT estimates with a deposit request. It opens per company from its business activities." },
       { q: "Is it connected to the customs system?", a: "Not yet. The declaration is made in the customs system and its number typed on the file; links to FASAH, CEISA and uCustoms wait on government permits." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at $899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -682,7 +682,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       { title: "E-commerce fulfilment", text: "Items, batches and expiry dates." },
     ],
     faqs: [
-      { q: "Which plan includes it?", a: "Growth, at USD 499 a month (⃁ 1,799 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Growth, at $499 a month (⃁ 1,799 in Saudi Arabia)." },
     ],
   },
 };

@@ -1,6 +1,3 @@
-Saudi riyal sign font (saudi-riyal-regular.woff2, saudi-riyal-bold.woff2), from the npm package
-@emran-alhaddad/saudi-riyal-font 1.1.0, used unmodified under the SIL Open Font License 1.1 below.
-
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 ===================================================
 
