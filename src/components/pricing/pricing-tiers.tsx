@@ -48,7 +48,7 @@ const copy: Record<Locale, Copy> = {
         slug: "free",
         name: "Free",
         who: "A first look, on real work.",
-        price: { sar: "SAR 0", usd: "USD 0" },
+        price: { sar: "⃁ 0", usd: "USD 0" },
         period: "free version",
         features: [
           "One activity: sea, air or land transport",
@@ -66,7 +66,7 @@ const copy: Record<Locale, Copy> = {
         slug: "basic",
         name: "Basic",
         who: "A company with one activity.",
-        price: { sar: "SAR 699", usd: "USD 199" },
+        price: { sar: "⃁ 699", usd: "USD 199" },
         period: "per month",
         features: [
           "One activity: sea, air, land transport or warehouse",
@@ -81,7 +81,7 @@ const copy: Record<Locale, Copy> = {
         slug: "growth",
         name: "Growth",
         who: "A company with more than one activity.",
-        price: { sar: "SAR 1,799", usd: "USD 499" },
+        price: { sar: "⃁ 1,799", usd: "USD 499" },
         period: "per month",
         features: [
           "Every freight and logistics activity: sea, air, consolidation and LCL, arrival notice and delivery order, land transport, warehouse, and inventory (3PL)",
@@ -98,7 +98,7 @@ const copy: Record<Locale, Copy> = {
         slug: "carrier",
         name: "Carrier & Agencies",
         who: "NVOCCs, shipping agencies and customs brokers.",
-        price: { sar: "SAR 3,299", usd: "USD 899" },
+        price: { sar: "⃁ 3,299", usd: "USD 899" },
         period: "per month",
         features: [
           "Everything in Growth",
@@ -114,7 +114,7 @@ const copy: Record<Locale, Copy> = {
         slug: "enterprise",
         name: "Enterprise",
         who: "Groups and branches, and anyone who needs a dedicated server.",
-        price: { sar: "From SAR 5,499", usd: "From USD 1,499" },
+        price: { sar: "From ⃁ 5,499", usd: "From USD 1,499" },
         period: "per month",
         features: [
           "Every activity",
@@ -165,7 +165,7 @@ const copy: Record<Locale, Copy> = {
         slug: "free",
         name: "المجانية",
         who: "نظرة أولى، على عمل حقيقي.",
-        price: { sar: "0 ريال", usd: "0 دولار" },
+        price: { sar: "⁦⃁ 0⁩", usd: "0 دولار" },
         period: "نسخة مجانية",
         features: [
           "نشاط واحد: بحري أو جوي أو نقل بري",
@@ -183,7 +183,7 @@ const copy: Record<Locale, Copy> = {
         slug: "basic",
         name: "الأساسية",
         who: "شركة بنشاط واحد.",
-        price: { sar: "699 ريال", usd: "199 دولار" },
+        price: { sar: "⁦⃁ 699⁩", usd: "199 دولار" },
         period: "شهرياً",
         features: [
           "نشاط واحد: بحري أو جوي أو نقل بري أو مستودع",
@@ -198,7 +198,7 @@ const copy: Record<Locale, Copy> = {
         slug: "growth",
         name: "النمو والتوسع",
         who: "شركة بأكثر من نشاط.",
-        price: { sar: "1,799 ريال", usd: "499 دولار" },
+        price: { sar: "⁦⃁ 1,799⁩", usd: "499 دولار" },
         period: "شهرياً",
         features: [
           "كل أنشطة الشحن واللوجستيات: البحري، والجوي، والتجميع LCL، وإشعار الوصول وإذن التسليم، والنقل البري، والمستودع، والمخزون (3PL)",
@@ -215,7 +215,7 @@ const copy: Record<Locale, Copy> = {
         slug: "carrier",
         name: "الناقل والوكالات",
         who: "NVOCC والوكالات الملاحية والمخلّصون.",
-        price: { sar: "3,299 ريال", usd: "899 دولار" },
+        price: { sar: "⁦⃁ 3,299⁩", usd: "899 دولار" },
         period: "شهرياً",
         features: [
           "كل ما في النمو والتوسع",
@@ -231,7 +231,7 @@ const copy: Record<Locale, Copy> = {
         slug: "enterprise",
         name: "المؤسسات",
         who: "المجموعات والفروع، ومن يحتاج خادماً خاصاً.",
-        price: { sar: "من 5,499 ريال", usd: "من 1,499 دولار" },
+        price: { sar: "من ⁦⃁ 5,499⁩", usd: "من 1,499 دولار" },
         period: "شهرياً",
         features: [
           "كل الأنشطة",

@@ -79,10 +79,10 @@ export function Logo({ className, inverse = false }: { className?: string; inver
       <Image
         src={inverse ? "/brand/routel-logo-white.png" : "/brand/routel-logo-black.png"}
         alt="ROUTEL – Logistics & Supply Chain Platform"
-        width={2000}
-        height={476}
+        width={1200}
+        height={265}
         priority
-        className="h-[34px] w-auto"
+        className="h-[32px] w-auto"
       />
     </span>
   );

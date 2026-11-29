@@ -18,7 +18,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Route rates and quotations",
         text: "Buying prices per route, by shipping line and container type, with the dates they're valid for, entered once or imported from an Excel rate sheet. Compare the lines on a route side by side, quote from the one you choose, and convert the accepted quotation to a booking with nothing typed twice.",
         points: ["Lines on a route, side by side", "Validity dates on every rate", "Convert to Booking in one action"],
-        mock: { title: "Quotation · Q-27-0431", badge: "Accepted", rows: [["Route", "Jeddah → Shanghai"], ["Ocean freight 2 × 40HC", "USD 4,200"], ["Local charges", "SAR 2,500"]], foot: "Convert to Booking" },
+        mock: { title: "Quotation · Q-27-0431", badge: "Accepted", rows: [["Route", "Jeddah → Shanghai"], ["Ocean freight 2 × 40HC", "USD 4,200"], ["Local charges", "⃁ 2,500"]], foot: "Convert to Booking" },
       },
       {
         title: "The carrier booking, read by AI",
@@ -36,7 +36,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Invoices, payments and the books",
         text: "Create Invoice turns the booking's sale lines into tax invoices; receipts and vendor payments post to the general ledger as they happen, and each booking shows its own profit.",
         points: ["Tax invoices from the charges", "Payments matched from the finance mailbox", "Profit per booking: AP, AR and net"],
-        mock: { title: "Tax invoice · INV-27-0431", badge: "Issued", rows: [["Ocean freight 2 × 40HC · VAT 0%", "USD 4,200"], ["Local charges · VAT 15%", "SAR 2,500 + 375"], ["Total", "SAR 18,625.00"]], foot: "Profit 23.2%" },
+        mock: { title: "Tax invoice · INV-27-0431", badge: "Issued", rows: [["Ocean freight 2 × 40HC · VAT 0%", "USD 4,200"], ["Local charges · VAT 15%", "⃁ 2,500 + 375"], ["Total", "⃁ 18,625.00"]], foot: "Profit 23.2%" },
       },
     ],
     flow: [
@@ -51,7 +51,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "Ask in a sentence. Confirm in one click.",
       text: "The assistant searches route rates, drafts the quotation and the booking, reads the carrier's files, and issues the House B/L and the invoice. Each write waits for a person's confirmation and is logged.",
       prompt: "Quote Jeddah to Shanghai, 2 × 40HC, for Al Noor.",
-      reply: "Quotation Q-27-0431 is ready from the route rate: USD 4,200 ocean freight plus SAR 2,500 local charges. Confirm to send it?",
+      reply: "Quotation Q-27-0431 is ready from the route rate: USD 4,200 ocean freight plus ⃁ 2,500 local charges. Confirm to send it?",
       confirm: true,
       tools: ["search_route_rates", "create_quotation", "create_job", "create_bill_of_lading", "create_invoice_from_charges"],
     },
@@ -234,7 +234,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Arrival notice, sent from ROUTEL",
         text: "Consignee and notify party, carrier, master and house numbers, vessel or flight, route, ETA, containers or pieces, and the charges due. Send by email goes from the operations mailbox with the PDF attached, filed on the booking.",
         points: ["PDF with the charges due", "Sent from the operations mailbox", "Filed under the booking"],
-        mock: { title: "Arrival Notice.pdf", badge: "Sent", rows: [["To", "Gulf Horizon FZE"], ["ETA", "21 Mar · Jeddah"], ["Charges due", "SAR 3,450.00"]], foot: "Sent by email" },
+        mock: { title: "Arrival Notice.pdf", badge: "Sent", rows: [["To", "Gulf Horizon FZE"], ["ETA", "21 Mar · Jeddah"], ["Charges due", "⃁ 3,450.00"]], foot: "Sent by email" },
       },
       {
         title: "Delivery order with checks",
@@ -260,7 +260,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "The day's releases, in one answer",
       text: "Ask the assistant what needs attention today: the notices due, the unpaid invoices holding a release, the partners near their credit limit. It reads the same alerts and credit status your team sees.",
       prompt: "Which imports can't be released yet, and why?",
-      reply: "Two: NXS27000402 is waiting on the telex release, and NXS27000405 has invoice INV-27-0405 unpaid, SAR 2,180.00.",
+      reply: "Two: NXS27000402 is waiting on the telex release, and NXS27000405 has invoice INV-27-0405 unpaid, ⃁ 2,180.00.",
       tools: ["get_alerts", "get_partner_credit_status"],
     },
     versus: [
@@ -344,7 +344,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     faqs: [
       { q: "Is NVOCC available today?", a: "Yes. It opens per company from its business activities. The electronic B/L waits on an agreement with a certified platform." },
       { q: "Will it change how our forwarding works?", a: "No. New modules are off by default and open per company from its business activities; existing work stays as it is." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (SAR 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -383,7 +383,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Billing a trip",
         text: "A completed trip goes into its booking's charges in one click: the haulage at the trip's price, waiting at the consignee beyond the free hours from the driver's own times, and a rented truck's hire as the AP cost. Alerts show containers whose free time is about to end, and fleet papers about to expire.",
         points: ["Haulage, waiting and truck hire", "Through the booking's charges", "Free time and papers in Alerts"],
-        mock: { title: "Billing · TO-27-0251", rows: [["Haulage", "SAR 950.00"], ["Waiting · 3 h", "SAR 150.00"], ["Billed", "Once, on the booking"]], foot: "Add to the booking's charges" },
+        mock: { title: "Billing · TO-27-0251", rows: [["Haulage", "⃁ 950.00"], ["Waiting · 3 h", "⃁ 150.00"], ["Billed", "Once, on the booking"]], foot: "Add to the booking's charges" },
       },
     ],
     flow: [
@@ -451,7 +451,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Release and storage charges",
         text: "Cargo collected from the warehouse is released on the delivery order's terms: the booking's charges paid or the partner's credit in force, otherwise only finance can release it, with a reason. Storage is billed by the tariff you set: by W/M, CBM or package, per day, week or month, after free days, with a minimum and handling in and out.",
         points: ["Loaded into a consolidation", "Release with payment checks", "Your own storage tariff"],
-        mock: { title: "Storage · WR-27-0533", rows: [["Free days", "5"], ["Billed", "9 days × 1.84 CBM"], ["Handling in/out", "SAR 120.00"]], foot: "Added to the booking's charges" },
+        mock: { title: "Storage · WR-27-0533", rows: [["Free days", "5"], ["Billed", "9 days × 1.84 CBM"], ["Handling in/out", "⃁ 120.00"]], foot: "Added to the booking's charges" },
       },
     ],
     flow: [
@@ -548,7 +548,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     ],
     faqs: [
       { q: "Which countries?", a: "Saudi Arabia, Malaysia and Indonesia together, with each country's manifest format, port fees, currency and tax as settings." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (SAR 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -575,7 +575,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Lines and the customs value",
         text: "Each line carries an HS code to the full 12-digit Saudi tariff line, the country of origin, a standard unit, the weights and the value. The customs value (CIF) is worked out per line at the customs exchange rate on the declaration date, with the freight and insurance shared over the lines by value or weight, and not added twice when the Incoterm already includes them.",
         points: ["12-digit Saudi tariff lines", "CIF at the customs rate", "Freight and insurance shared"],
-        mock: { title: "Customs value", rows: [["Invoice · USD 48,200", "@ 3.7500"], ["Freight and insurance", "Shared by value"], ["Customs value (CIF)", "SAR 184,600.00"]], foot: "Worked out per line" },
+        mock: { title: "Customs value", rows: [["Invoice · USD 48,200", "@ 3.7500"], ["Freight and insurance", "Shared by value"], ["Customs value (CIF)", "⃁ 184,600.00"]], foot: "Worked out per line" },
       },
       {
         title: "Status, inspection and release",
@@ -616,7 +616,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     faqs: [
       { q: "Is it available today?", a: "Yes: the clearance file, the commercial invoice read with AI, HS code suggestions the broker confirms, and duty and VAT estimates with a deposit request. It opens per company from its business activities." },
       { q: "Is it connected to the customs system?", a: "Not yet. The declaration is made in the customs system and its number typed on the file; links to FASAH, CEISA and uCustoms wait on government permits." },
-      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (SAR 3,299 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Carrier & Agencies, at USD 899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
 
@@ -655,7 +655,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Monthly billing",
         text: "Storage per pallet per day or per CBM per month, handling per movement and value-added services, gathered in a monthly run that creates draft invoices for the accountant to review and issue.",
         points: ["Storage and handling", "Value-added services", "Drafts for the accountant"],
-        mock: { title: "Billing run · October", rows: [["Clients", "14"], ["Draft invoices", "14"], ["Total", "SAR 96,420.00"]], foot: "Review and issue" },
+        mock: { title: "Billing run · October", rows: [["Clients", "14"], ["Draft invoices", "14"], ["Total", "⃁ 96,420.00"]], foot: "Review and issue" },
       },
     ],
     flow: [
@@ -682,7 +682,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       { title: "E-commerce fulfilment", text: "Items, batches and expiry dates." },
     ],
     faqs: [
-      { q: "Which plan includes it?", a: "Growth, at USD 499 a month (SAR 1,799 in Saudi Arabia)." },
+      { q: "Which plan includes it?", a: "Growth, at USD 499 a month (⃁ 1,799 in Saudi Arabia)." },
     ],
   },
 };
