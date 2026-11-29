@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "@fontsource-variable/jetbrains-mono";
@@ -61,6 +62,15 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
           <main className="flex-1">{children}</main>
           <Footer />
         </LocaleProvider>
+        {/* Google Analytics (GA4). Page views on client-side navigation come from GA4's enhanced measurement. */}
+        {site.gaId ? (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.gaId}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${site.gaId}');`}
+            </Script>
+          </>
+        ) : null}
       </body>
     </html>
   );
