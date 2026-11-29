@@ -303,7 +303,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Demurrage and detention, both sides",
         text: "Each container on the booking keeps its dates, import and export. Two tariffs, your customer's and the line's, with free days and daily tiers per port, container type and partner; ROUTEL works out what you bill and what the line will bill you, shows the margin, and adds the charge to the booking once. The line's D&D invoice is read from its PDF, container by container.",
         points: ["Your tariff and the line's", "Per container, AR and AP", "Expected D&D and Alerts"],
-        mock: { title: "D&D · MSCU 551903-4", rows: [["Free days", "4 · ended 19 Mar"], ["To bill (AR)", "6 days · USD 150"], ["Line's charge (AP)", "6 days · USD 120"]], foot: "Margin USD 30" },
+        mock: { title: "D&D · MSCU 551903-7", rows: [["Free days", "4 · ended 19 Mar"], ["To bill (AR)", "6 days · USD 150"], ["Line's charge (AP)", "6 days · USD 120"]], foot: "Margin USD 30" },
       },
       {
         title: "Agents and profit share",
@@ -329,7 +329,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "The line's D&D invoice, checked container by container",
       text: "AI reads the line's demurrage and detention invoice from its PDF or photo, container by container, next to what your tariff says it should be; you review before anything is saved.",
       prompt: "Which containers run out of free time this week?",
-      reply: "Three, all at Jeddah: MSCU 551903-4 on Tuesday, and two of Gulf Horizon's on Thursday. Show the expected D&D for each?",
+      reply: "Three, all at Jeddah: MSCU 551903-7 on Tuesday, and two of Gulf Horizon's on Thursday. Show the expected D&D for each?",
     },
     versus: [
       { topic: "Own-name B/L", them: "Templates in a word processor", us: "Numbered, signed by an authorised user, tracked" },
@@ -365,7 +365,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Transport orders",
         text: "Made from the booking (one order per container) or on their own for an AR partner. Each order takes its stops from the movement and the booking, a lane that sets the price, the planned date and the day the container's free time ends. Assign the driver, the prime mover and the trailer, and the order goes from Assigned to On the road to Completed.",
         points: ["From the booking or on its own", "Stops from the movement", "Lanes that set the price"],
-        mock: { title: "Transport order · TO-27-0251", badge: "Assigned", rows: [["Movement", "Import · port to consignee"], ["Container", "CMAU 330918-2"], ["Free time ends", "27 Mar"]], foot: "Truck 4730 · driver" },
+        mock: { title: "Transport order · TO-27-0251", badge: "Assigned", rows: [["Movement", "Import · port to consignee"], ["Container", "CMAU 330918-0"], ["Free time ends", "27 Mar"]], foot: "Truck 4730 · driver" },
       },
       {
         title: "The driver's phone link",
@@ -397,7 +397,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       title: "The fuel receipt, read from a photo",
       text: "AI reads the driver's receipt photo into the expense; an amount or odometer the driver types wins over what it read, and nothing counts until the office approves it.",
       prompt: "Which containers on the road run out of free time this week?",
-      reply: "Two: CMAU 330918-2 on TO-27-0251 ends on 27 Mar, and TGHU 801224-7 has already passed it. Open the orders?",
+      reply: "Two: CMAU 330918-0 on TO-27-0251 ends on 27 Mar, and TGHU 801224-2 has already passed it. Open the orders?",
     },
     versus: [
       { topic: "Driver tools", them: "An app to install and log into", us: "A link on WhatsApp, no account" },
@@ -445,7 +445,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "Labels, scanned at loading",
         text: "A QR label is printed for every package. When a consolidation is loaded, the phone camera reads each label: a package of another booking or consolidation gets a loud STOP, and the count shows a missing package before the container is closed.",
         points: ["One label per package", "Scanned with the phone", "Missing or wrong caught before closing"],
-        mock: { title: "Loading CON-27-0031", badge: "11 / 12", rows: [["Scanned", "11 packages"], ["Missing", "WR-27-0533 · carton 7"], ["Container", "TGHU 662041-9"]], foot: "Hold before closing" },
+        mock: { title: "Loading CON-27-0031", badge: "11 / 12", rows: [["Scanned", "11 packages"], ["Missing", "WR-27-0533 · carton 7"], ["Container", "TGHU 662041-2"]], foot: "Hold before closing" },
       },
       {
         title: "Release and storage charges",
@@ -514,7 +514,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
         title: "On behalf of the line",
         text: "Delivery orders for each line B/L, on the line's conditions (the original or a telex release, the charges paid), and demurrage collected on the line's tariff, on the same engines as forwarding.",
         points: ["Delivery orders for the line", "D&D on the line's tariff", "The same checks as forwarding"],
-        mock: { title: "DO for MEDU4471820", rows: [["Release", "Original B/L received ✓"], ["Charges", "Paid ✓"], ["D&D", "Within free time"]], foot: "Issue on behalf of the line" },
+        mock: { title: "DO for MEDU4471824", rows: [["Release", "Original B/L received ✓"], ["Charges", "Paid ✓"], ["D&D", "Within free time"]], foot: "Issue on behalf of the line" },
       },
       {
         title: "PDA and FDA",
