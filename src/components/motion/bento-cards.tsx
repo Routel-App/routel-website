@@ -121,8 +121,8 @@ export function ContainersCard({ className }: { className?: string }) {
 export function CurrencyCard({ className }: { className?: string }) {
   const locale = useLocale();
   const t = L(locale, {
-    en: { title: "Two currencies, one rate per booking", text: "Charge in USD or your base currency; profit converts at the booking's own rate.", base: "MYR", rate: 4.47, label: "Ocean freight · cost" },
-    ar: { title: "عملتان وسعر صرف واحد لكل حجز", text: "رسوم بالدولار أو بالريال، والربح يُحسب بسعر الحجز نفسه.", base: "SAR", rate: 3.75, label: "شحن بحري · تكلفة" },
+    en: { title: "Two currencies, one rate per booking", text: "Charge in USD or your base currency; profit converts at the booking's own rate.", base: "MYR", sign: "MYR", rate: 4.47, label: "Ocean freight · cost" },
+    ar: { title: "عملتان وسعر صرف واحد لكل حجز", text: "رسوم بالدولار أو بالريال، والربح يُحسب بسعر الحجز نفسه.", base: "SAR", sign: "⃁", rate: 3.75, label: "شحن بحري · تكلفة" },
   });
   const usd = 4200;
   const ref = useLoop((el) => {
@@ -149,7 +149,7 @@ export function CurrencyCard({ className }: { className?: string }) {
           <p className="text-[11.5px] text-fog-500">{t.label}</p>
           <p dir="ltr" data-num="" className="mt-1 font-mono text-2xl font-semibold tabular-nums rtl:text-end">USD 4,200.00</p>
           <p dir="ltr" data-conv="" className="mt-1 font-mono text-[12.5px] text-spark-700 rtl:text-end">
-            ≈ {t.base} {(usd * t.rate).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} @ {t.rate.toFixed(4)}
+            ≈ {t.sign} {(usd * t.rate).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} @ {t.rate.toFixed(4)}
           </p>
         </div>
         <div dir="ltr" className="mt-3 flex gap-2">
@@ -321,7 +321,7 @@ export function PaymentMatchCard({ className }: { className?: string }) {
   const locale = useLocale();
   const t = L(locale, {
     en: { title: "Payments matched from the finance mailbox", text: "ROUTEL proposes the invoice a payment belongs to. A person confirms.", mail: "Payment advice · Straits Electronics", inv: "INV-27-0418", amt: "MYR 13,007.00", match: "Suggested match", confirm: "Confirm" },
-    ar: { title: "مطابقة الدفعات من بريد المالية", text: "يقترح ROUTEL الفاتورة التي تخص الدفعة، ويؤكدها شخص.", mail: "إشعار دفع · شركة الرواد للتجارة", inv: "INV-27-0418", amt: "SAR 11,127.50", match: "مطابقة مقترحة", confirm: "تأكيد" },
+    ar: { title: "مطابقة الدفعات من بريد المالية", text: "يقترح ROUTEL الفاتورة التي تخص الدفعة، ويؤكدها شخص.", mail: "إشعار دفع · شركة الرواد للتجارة", inv: "INV-27-0418", amt: "⁦⃁ 11,127.50⁩", match: "مطابقة مقترحة", confirm: "تأكيد" },
   });
   const ref = useLoop((el) => {
     const line = el.querySelector<SVGPathElement>("[data-link]");

@@ -38,7 +38,7 @@ type FinanceCopy = {
   expenseCategories: string[];
   expensesNote: string;
   cta: string;
-  /** Base currency shown in the mock figures. */
+  /** Base currency's sign or code, shown before the mock figures. */
   currency: string;
   fxLine: string;
 };
@@ -105,8 +105,8 @@ const copy = {
     expenseCategories: ["الإيجار", "الرواتب", "المرافق", "العمولات", "فروق صرف العملات", "+ فئاتك الخاصة"],
     expensesNote: "كل فئة مرتبطة بحساب مصروفات تشغيلية. وبنود الرواتب مرتبطة بالموظفين المسجّلين.",
     cta: "استكشف الفوترة والمالية",
-    currency: "SAR",
-    fxLine: "≈ SAR 15,750.00 @ 3.7500",
+    currency: "⃁",
+    fxLine: "≈ ⃁ 15,750.00 @ 3.7500",
   },
 } satisfies Record<Locale, FinanceCopy>;
 

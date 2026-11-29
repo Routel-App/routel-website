@@ -2,14 +2,14 @@ import { Fragment, type ReactNode } from "react";
 
 /**
  * Codes, amounts and numbers inside Arabic text, isolated left to right so
- * the browser's bidi algorithm can't reorder them: "+SAR 20.00" stays one
+ * the browser's bidi algorithm can't reorder them: "+⃁ 20.00" stays one
  * piece, "64 / 64" keeps its order, a "+" or "%" stays on its own side. Runs
- * of Latin letters, digits and the signs that belong to them ("SAR 3,450.00",
+ * of Latin letters, digits and the signs that belong to them ("⃁ 3,450.00",
  * "MSCU 442118-0", "1 × 40HC", "29.2%") each go in a <bdi dir="ltr">;
  * everything else is left as it is. In English text only document numbers
  * are kept whole (no line break at their hyphens).
  */
-const RUN = /[A-Za-z0-9+#&][A-Za-z0-9+#&\-.,:/×% ]*[A-Za-z0-9%]|[A-Za-z0-9]/g;
+const RUN = /[A-Za-z0-9+#&\u20C1][A-Za-z0-9+#&\u20C1\-.,:/×% ]*[A-Za-z0-9%]|[A-Za-z0-9]/g;
 
 const ARABIC = /[\u0600-\u06FF]/;
 /** Document numbers ("INV-27-0412", "CCNXS27000077"): never broken at their hyphens. */
