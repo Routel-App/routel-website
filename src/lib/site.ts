@@ -13,6 +13,8 @@ export const site = {
   cta: { href: "/demo" },
   /** The public contact address, shown in the footer and on the About page. */
   email: "info@routel.app",
+  /** Google Analytics 4 measurement ID; empty disables the tag. */
+  gaId: "G-CK0B8P2GN4",
 } as const;
 
 type SiteCopy = {

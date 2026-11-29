@@ -68,7 +68,7 @@ export const privacyId: LegalTranslationCopy = {
       title: "7. Pihak yang memproses data atas nama kami",
       body: [
         "Kami menggunakan penyedia berikut, berdasarkan ketentuan pemrosesan data mereka dan terbatas pada tujuan yang disebutkan:",
-        "- Hostinger: server pribadi virtual (VPS) yang menjalankan layanan dan basis datanya.\n- Cloudflare: penyimpanan objek R2 untuk berkas yang Anda unggah dan untuk cadangan, serta DNS.\n- Clerk: proses masuk (sign-in) dan keamanan akun.\n- OpenAI: pemrosesan AI, sebagaimana dijelaskan di bagian 5.\n- Microsoft atau Zoho: hanya jika kotak surat dari penyedia tersebut dihubungkan, dan hanya melalui akses yang diberikan.\n- Vercel: hosting situs web routel.app, termasuk log servernya.",
+        "- Hostinger: server pribadi virtual (VPS) yang menjalankan layanan dan basis datanya.\n- Cloudflare: penyimpanan objek R2 untuk berkas yang Anda unggah dan untuk cadangan, serta DNS.\n- Clerk: proses masuk (sign-in) dan keamanan akun.\n- OpenAI: pemrosesan AI, sebagaimana dijelaskan di bagian 5.\n- Microsoft atau Zoho: hanya jika kotak surat dari penyedia tersebut dihubungkan, dan hanya melalui akses yang diberikan.\n- Vercel: hosting situs web routel.app, termasuk log servernya.\n- Google (Google Analytics): statistik kunjungan situs web routel.app.",
         "Kami tidak mengungkapkan data pribadi kepada pihak lain, kecuali jika diwajibkan oleh hukum atau untuk melindungi layanan dan penggunanya dari kerugian.",
       ],
     },
@@ -104,7 +104,7 @@ export const privacyId: LegalTranslationCopy = {
     {
       title: "12. Cookie",
       body: [
-        "Situs web tidak memasang cookie apa pun. Aplikasi menggunakan cookie masuk (sign-in) yang dipasang oleh Clerk agar Anda tetap masuk.",
+        "Situs web menggunakan Google Analytics untuk mengukur kunjungan: halaman mana yang dibuka, dari mana, dan di jenis perangkat apa. Google memasang cookie analitik untuk itu dan memproses statistiknya atas nama kami; Google tidak menerima nama Anda atau apa pun yang Anda ketik di formulir. Aplikasi menggunakan cookie masuk (sign-in) yang dipasang oleh Clerk agar Anda tetap masuk. Keduanya tidak menggunakan cookie iklan.",
       ],
     },
     {
