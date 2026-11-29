@@ -70,9 +70,9 @@ export function ContainersCard({ className }: { className?: string }) {
     ar: { title: "كل حاوية في حجزها", text: "أرقام الحاويات وأنواعها في الحجز نفسه، مع حالة يراها الجميع.", steps: ["دخول البوابة", "تم التحميل", "غادرت"] },
   });
   const boxes = [
-    ["MSCU 482113 7", "40HC", "hero"],
-    ["MSKU 920114 5", "40HC", paint.teal],
-    ["TGHU 771020 3", "20GP", paint.fog],
+    ["MSCU 482113 0", "40HC", "hero"],
+    ["MSKU 920114 6", "40HC", paint.teal],
+    ["TGHU 771020 7", "20GP", paint.fog],
   ];
   const ref = useLoop((el) => {
     const pills = gsap.utils.toArray<HTMLElement>("[data-pill]", el);
@@ -424,14 +424,14 @@ export function BillOfLadingCard({ className }: { className?: string }) {
       text: "Generate Bill of Lading lays out the booking's own data the way a carrier's B/L looks, with its container annexure.",
       doc: "BILL OF LADING",
       annex: "Container annexure",
-      fields: [["Shipper", "Straits Electronics Sdn Bhd"], ["Consignee", "Shanghai Huatai Trading Co."], ["Vessel / voyage", "MSC AURORA 503E"], ["Port of loading → discharge", "Port Klang → Shanghai"], ["Containers", "MSCU 482113 7 · 40HC"]],
+      fields: [["Shipper", "Straits Electronics Sdn Bhd"], ["Consignee", "Shanghai Huatai Trading Co."], ["Vessel / voyage", "MSC AURORA 503E"], ["Port of loading → discharge", "Port Klang → Shanghai"], ["Containers", "MSCU 482113 0 · 40HC"]],
     },
     ar: {
       title: "بوليصة شحن فرعية من الحجز بنقرة",
       text: "زر «إنشاء بوليصة الشحن» يرتّب بيانات الحجز نفسه بشكل بوليصة الناقل، مع ملحق الحاويات.",
       doc: "BILL OF LADING",
       annex: "ملحق الحاويات",
-      fields: [["الشاحن", "شركة الرواد للتجارة"], ["المرسل إليه", "Shanghai Huatai Trading Co."], ["السفينة / الرحلة", "MSC AURORA 503E"], ["ميناء الشحن ← التفريغ", "جدة ← شنغهاي"], ["الحاويات", "MSCU 482113 7 · 40HC"]],
+      fields: [["الشاحن", "شركة الرواد للتجارة"], ["المرسل إليه", "Shanghai Huatai Trading Co."], ["السفينة / الرحلة", "MSC AURORA 503E"], ["ميناء الشحن ← التفريغ", "جدة ← شنغهاي"], ["الحاويات", "MSCU 482113 0 · 40HC"]],
     },
   });
   const ref = useLoop((el) => {
