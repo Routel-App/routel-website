@@ -25,6 +25,13 @@ export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const copy = siteCopy[locale];
   const title = `${site.name} — ${copy.tagline}`;
+  // The share image (1200×630) is the same on every page and in both languages.
+  const image = {
+    url: "/brand/og-image.jpg",
+    width: 1200,
+    height: 630,
+    alt: "ROUTEL: the operating system that knows shipping the way its experts do",
+  };
   return {
     metadataBase: new URL(site.url),
     title: { default: title, template: `%s — ${site.name}` },
@@ -36,8 +43,9 @@ export async function generateMetadata(): Promise<Metadata> {
       description: copy.description,
       url: locale === "en" ? site.url : `${site.url}/${locale}`,
       locale: locale === "ar" ? "ar_SA" : "en_US",
+      images: [image],
     },
-    twitter: { card: "summary_large_image", title, description: copy.description },
+    twitter: { card: "summary_large_image", title, description: copy.description, images: [image] },
     robots: { index: true, follow: true },
   };
 }
