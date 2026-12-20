@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const ENTITY = site.legalName;
 export const PRIVACY_EMAIL = "privacy@routel.app";
-export const LEGAL_UPDATED = "2026-11-29";
+export const LEGAL_UPDATED = "2026-12-20";
 export const CONTACT_EMAIL = site.email;
 
 /**
@@ -53,7 +53,7 @@ export const terms: Record<Locale, LegalCopy> = {
         title: "4. Paid plans",
         body: [
           "Paid plans are subscriptions, billed monthly or yearly at the prices on the pricing page. Every paid plan has unlimited users and no implementation fees.",
-          "On the paid plans, where your country has VAT or sales tax, the tax invoice is issued inside ROUTEL. For companies in Saudi Arabia, it is e-invoicing compliant with the Zakat, Tax and Customs Authority (ZATCA). You remain responsible for the tax details your company enters and for the invoices it issues.",
+          "On the paid plans, where your country has VAT or sales tax, the tax invoice is issued inside ROUTEL. For companies in Saudi Arabia, it is e-invoicing compliant with the Zakat, Tax and Customs Authority (ZATCA). You remain responsible for the tax details your company enters and for the invoices it issues. For companies in India, ROUTEL does not yet issue GST tax invoices that meet India's statutory rules (such as the CGST, SGST and IGST split, HSN and SAC codes, e-invoicing with an Invoice Reference Number, and e-way bills): until it does, the invoice ROUTEL produces for an Indian company is a commercial invoice, and the company is responsible for issuing statutory GST invoices from a system or process that its tax adviser has confirmed.",
           "Fees that we pass through to you, such as government fees for a government link, an electronic Bill of Lading or a customs declaration, are shown separately before you incur them.",
           "We may change a plan's price with at least 30 days' notice; the new price applies from your next billing period. Founding-customer prices are locked for the period stated in the offer.",
           "You may cancel at any time from your account or by writing to us. Cancellation takes effect at the end of the current billing period, and fees already paid are not refunded except where the law requires. When a paid plan ends or is not renewed, the account moves to the free version; nothing is deleted.",
@@ -128,7 +128,7 @@ export const terms: Record<Locale, LegalCopy> = {
         title: "14. Governing law and disputes",
         body: [
           "Each subscription is for one company in one country, the country of its ROUTEL deployment. These terms are governed by the laws of the country where your company is registered.",
-          "Any dispute arising out of or in connection with these terms that cannot be settled amicably will be finally resolved by arbitration seated in that country, under the rules of its main arbitration centre: in Saudi Arabia, the Saudi Center for Commercial Arbitration (SCCA); in Qatar, the Qatar International Center for Conciliation and Arbitration (QICCA); in Malaysia, the Asian International Arbitration Centre (AIAC); in Indonesia, the Indonesian National Board of Arbitration (BANI). The arbitration will be conducted in English or Arabic, as the parties agree, or in the official language of the seat where the law requires it (for example, Indonesian in Indonesia). Either party may seek urgent interim relief from the competent courts.",
+          "Any dispute arising out of or in connection with these terms that cannot be settled amicably will be finally resolved by arbitration seated in that country, under the rules of its main arbitration centre: in Saudi Arabia, the Saudi Center for Commercial Arbitration (SCCA); in Qatar, the Qatar International Center for Conciliation and Arbitration (QICCA); in Malaysia, the Asian International Arbitration Centre (AIAC); in Indonesia, the Indonesian National Board of Arbitration (BANI); in India, the Mumbai Centre for International Arbitration (MCIA). The arbitration will be conducted in English or Arabic, as the parties agree, or in the official language of the seat where the law requires it (for example, Indonesian in Indonesia). Either party may seek urgent interim relief from the competent courts.",
         ],
       },
       {
@@ -174,7 +174,7 @@ export const terms: Record<Locale, LegalCopy> = {
         title: "4. الخطط المدفوعة",
         body: [
           "الخطط المدفوعة اشتراكات تُحتسب شهرياً أو سنوياً بالأسعار المبيّنة في صفحة الأسعار. وكل خطة مدفوعة بلا حد للمستخدمين وبلا رسوم تطبيق.",
-          "وفي الخطط المدفوعة، حيث يكون في دولتك ضريبة قيمة مضافة أو ضريبة مبيعات، تصدر الفاتورة الضريبية داخل ROUTEL، وهي للشركات في المملكة العربية السعودية فوترة إلكترونية متوافقة مع هيئة الزكاة والضريبة والجمارك. وتبقى شركتك مسؤولة عن البيانات الضريبية التي تُدخلها وعن الفواتير التي تصدرها.",
+          "وفي الخطط المدفوعة، حيث يكون في دولتك ضريبة قيمة مضافة أو ضريبة مبيعات، تصدر الفاتورة الضريبية داخل ROUTEL، وهي للشركات في المملكة العربية السعودية فوترة إلكترونية متوافقة مع هيئة الزكاة والضريبة والجمارك. وتبقى شركتك مسؤولة عن البيانات الضريبية التي تُدخلها وعن الفواتير التي تصدرها. وللشركات في الهند، لا يُصدر ROUTEL بعد فواتير ضريبة السلع والخدمات (GST) التي تستوفي الشروط النظامية الهندية (مثل فصل CGST وSGST وIGST، ورموز HSN وSAC، والفوترة الإلكترونية برقم مرجع الفاتورة IRN، وسند الشحن الإلكتروني e-way bill)، وإلى أن يفعل تكون الفاتورة التي ينتجها لشركة هندية فاتورة تجارية، وتتولى الشركة إصدار فواتير GST النظامية من نظام أو إجراء يؤكده مستشارها الضريبي.",
           "أما الرسوم التي نمرّرها إليك، مثل الرسوم الحكومية للربط الحكومي أو البوليصة الإلكترونية أو البيان الجمركي، فتُعرض منفصلة قبل أن تتحملها.",
           "يجوز لنا تغيير سعر خطة بإشعار لا يقل عن 30 يوماً، ويسري السعر الجديد من فترة الفوترة التالية. وأسعار العملاء المؤسسين مثبّتة للمدة المذكورة في العرض.",
           "يمكنك الإلغاء في أي وقت من حسابك أو بالكتابة إلينا. ويسري الإلغاء بنهاية فترة الفوترة الحالية، ولا تُسترد الرسوم المدفوعة إلا حيث يوجب النظام ذلك. وحين تنتهي خطة مدفوعة أو لا تُجدَّد ينتقل الحساب إلى النسخة المجانية، ولا يُحذف شيء.",
@@ -249,7 +249,7 @@ export const terms: Record<Locale, LegalCopy> = {
         title: "14. النظام الواجب التطبيق وتسوية النزاعات",
         body: [
           "كل اشتراك لشركة واحدة في دولة واحدة، هي دولة نسخة ROUTEL الخاصة بها. وتخضع هذه الشروط لأنظمة الدولة التي سُجّلت فيها شركتك وتُفسَّر وفقاً لها.",
-          "وأي نزاع ينشأ عن هذه الشروط أو يتصل بها ويتعذر حله ودياً، يُحال إلى التحكيم للفصل فيه نهائياً، ويكون مقر التحكيم في تلك الدولة، وفق قواعد مركز التحكيم الرئيس فيها: في المملكة العربية السعودية، المركز السعودي للتحكيم التجاري (SCCA)؛ وفي قطر، مركز قطر الدولي للتوفيق والتحكيم (QICCA)؛ وفي ماليزيا، المركز الآسيوي الدولي للتحكيم (AIAC)؛ وفي إندونيسيا، الهيئة الوطنية الإندونيسية للتحكيم (BANI). ويجري التحكيم بالإنجليزية أو العربية بحسب اتفاق الطرفين، أو باللغة الرسمية لبلد مقر التحكيم حين يوجب القانون ذلك (كالإندونيسية في إندونيسيا). ولأي من الطرفين أن يلجأ إلى المحاكم المختصة لطلب الإجراءات الوقتية أو المستعجلة.",
+          "وأي نزاع ينشأ عن هذه الشروط أو يتصل بها ويتعذر حله ودياً، يُحال إلى التحكيم للفصل فيه نهائياً، ويكون مقر التحكيم في تلك الدولة، وفق قواعد مركز التحكيم الرئيس فيها: في المملكة العربية السعودية، المركز السعودي للتحكيم التجاري (SCCA)؛ وفي قطر، مركز قطر الدولي للتوفيق والتحكيم (QICCA)؛ وفي ماليزيا، المركز الآسيوي الدولي للتحكيم (AIAC)؛ وفي إندونيسيا، الهيئة الوطنية الإندونيسية للتحكيم (BANI)؛ وفي الهند، مركز مومباي الدولي للتحكيم (MCIA). ويجري التحكيم بالإنجليزية أو العربية بحسب اتفاق الطرفين، أو باللغة الرسمية لبلد مقر التحكيم حين يوجب القانون ذلك (كالإندونيسية في إندونيسيا). ولأي من الطرفين أن يلجأ إلى المحاكم المختصة لطلب الإجراءات الوقتية أو المستعجلة.",
         ],
       },
       {
