@@ -21,11 +21,11 @@ const copy: Record<Locale, Copy> = {
   en: {
     eyebrow: "Built for your market",
     title: "Your currency, your tax rules, your language",
-    lead: "Built for the GCC — Saudi Arabia and Qatar — and Southeast Asia; it already runs in Saudi Arabia, Malaysia and Indonesia. Each deployment runs in its country's base currency with that country's tax, and the whole interface works in English or Arabic, right to left.",
+    lead: "Built for the GCC — Saudi Arabia and Qatar — and for South and Southeast Asia; it already runs in four countries: Saudi Arabia, Malaysia, Indonesia and India. Each deployment runs in its country's base currency with that country's tax, and the whole interface works in English or Arabic, right to left.",
     hint: "The same booking, both ways",
     cards: [
       { title: "Two currencies, no spreadsheets", text: "Documents use your base currency and USD. Vendor costs in USD convert at the booking's own rate, so profit is right." },
-      { title: "Tax by country", text: "VAT in Saudi Arabia, SST in Malaysia, PPN in Indonesia, each with its own rates and its own tax report." },
+      { title: "Tax by country", text: "VAT in Saudi Arabia, SST in Malaysia, PPN in Indonesia and GST in India, each with its own rates and its own tax report." },
       { title: "Bilingual tax invoices", text: "A Tax Invoice (or Simplified Tax Invoice) in Arabic and English. ZATCA-compliant e-invoicing for Saudi Arabia (Fatoora), with the QR code." },
       { title: "Arabic, right to left", text: "Every screen works in Arabic as well as English, mirrored right to left, and the AI assistant answers in any language." },
     ],
@@ -34,16 +34,17 @@ const copy: Record<Locale, Copy> = {
       { name: "Saudi Arabia", money: "SAR + USD", tax: "VAT 15%" },
       { name: "Malaysia", money: "MYR + USD", tax: "SST 6%" },
       { name: "Indonesia", money: "IDR + USD", tax: "PPN 11%" },
+      { name: "India", money: "INR + USD", tax: "GST" },
     ],
   },
   ar: {
     eyebrow: "مصمَّم لسوقك",
     title: "بعملتك، وبضريبتك، وبلغتك",
-    lead: "مصمم لدول الخليج — السعودية وقطر — ولجنوب شرق آسيا، ويعمل اليوم في السعودية وماليزيا وإندونيسيا. ويعمل بعملة بلدك مع الدولار الأمريكي، وبضريبة بلدك، وبواجهة عربية كاملة من اليمين إلى اليسار، مع الإنجليزية متى احتجتها.",
+    lead: "مصمم لدول الخليج — السعودية وقطر — ولجنوب آسيا وجنوب شرقها، ويعمل اليوم في أربع دول: السعودية وماليزيا وإندونيسيا والهند. ويعمل بعملة بلدك مع الدولار الأمريكي، وبضريبة بلدك، وبواجهة عربية كاملة من اليمين إلى اليسار، مع الإنجليزية متى احتجتها.",
     hint: "الحجز نفسه باللغتين",
     cards: [
       { title: "عملتك والدولار", text: "المستندات بعملة بلدك والدولار فقط، وتكاليف الموردين بالدولار تُحوَّل بسعر الحجز نفسه، فيبقى الربح صحيحاً." },
-      { title: "الضريبة حسب البلد", text: "ضريبة القيمة المضافة في السعودية، وSST في ماليزيا، وPPN في إندونيسيا، ولكلٍّ منها نسبها وتقريرها الضريبي من الفواتير نفسها." },
+      { title: "الضريبة حسب البلد", text: "ضريبة القيمة المضافة في السعودية، وSST في ماليزيا، وPPN في إندونيسيا، وGST في الهند، ولكلٍّ منها نسبها وتقريرها الضريبي من الفواتير نفسها." },
       { title: "فاتورة ضريبية باللغتين", text: "«فاتورة ضريبية» أو «فاتورة ضريبية مبسطة» بالعربية والإنجليزية. وفي السعودية فوترة إلكترونية متوافقة مع متطلبات هيئة الزكاة والضريبة والجمارك (فاتورة)، برمز QR." },
       { title: "عربي من اليمين إلى اليسار", text: "كل الشاشات تعمل بالعربية كما تعمل بالإنجليزية، باتجاه من اليمين إلى اليسار، والمساعد الذكي يجيب بأي لغة." },
     ],

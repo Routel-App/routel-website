@@ -24,7 +24,7 @@ export function generateStaticParams() {
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const copy = siteCopy[locale];
-  const title = `${site.name} — ${copy.tagline}`;
+  const title = `${site.name} – ${copy.tagline}`;
   // The share image (1200×630) is the same on every page and in both languages.
   const image = {
     url: "/brand/og-image.jpg",
