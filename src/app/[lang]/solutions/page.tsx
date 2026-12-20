@@ -14,7 +14,7 @@ const copy = {
   en: {
     metaTitle: "Solutions",
     metaDescription:
-      "ROUTEL, the Maritime & Logistics Operating System: sea and air freight forwarding, consolidation and LCL, arrival notices and delivery orders, NVOCC, land transport, warehouse receipts and CFS, and shipping agency, customs clearance and inventory for your clients (3PL).",
+      "ROUTEL, the Logistics & Supply Chain Platform: sea and air freight forwarding, consolidation and LCL, arrival notices and delivery orders, NVOCC, land transport, warehouse receipts and CFS, and shipping agency, customs clearance and inventory for your clients (3PL).",
     eyebrow: "Solutions",
     title: "Every line of the trade, on one operating system that knows it",
     lead: "ROUTEL runs the daily work of maritime and logistics companies end to end: one booking at the centre, every document generated from it and checked against the rules of the trade, and an AI assistant that prepares the work with you. Open the services your company offers; each one switches on as a module.",
@@ -35,7 +35,7 @@ const copy = {
   ar: {
     metaTitle: "الحلول",
     metaDescription:
-      "ROUTEL، نظام التشغيل البحري واللوجستي: الشحن البحري والجوي والتجميع وLCL وإشعارات الوصول وأذونات التسليم، والناقل غير المالك للسفن، والنقل البري، وإيصالات المستودع ومحطة التعبئة والتفريغ (CFS)، والوكالة الملاحية، والتخليص الجمركي، ومخزون العملاء 3PL.",
+      "ROUTEL، منصة الخدمات اللوجستية وسلاسل الإمداد: الشحن البحري والجوي والتجميع وLCL وإشعارات الوصول وأذونات التسليم، والناقل غير المالك للسفن، والنقل البري، وإيصالات المستودع ومحطة التعبئة والتفريغ (CFS)، والوكالة الملاحية، والتخليص الجمركي، ومخزون العملاء 3PL.",
     eyebrow: "الحلول",
     title: "كل أنشطة الشحن، على نظام تشغيل واحد يعرف أصولها",
     lead: "يدير ROUTEL العمل اليومي لشركات الشحن البحري والخدمات اللوجستية من أوله إلى آخره: حجز واحد في المركز، وكل مستند يُنشأ منه ويُراجَع وفق قواعد المهنة، ومساعد ذكي يجهّز العمل معك. افتح الخدمات التي تقدمها شركتك، فتعمل كل خدمة وحدةً مستقلة.",

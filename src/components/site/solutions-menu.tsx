@@ -11,8 +11,8 @@ import { useLocale } from "@/components/i18n/locale-provider";
 import type { Locale } from "@/lib/i18n";
 
 const copy = {
-  en: { label: "Solutions", all: "All solutions", allText: "Every service on one Maritime & Logistics Operating System." },
-  ar: { label: "الحلول", all: "كل الحلول", allText: "كل الخدمات على نظام تشغيل بحري ولوجستي واحد." },
+  en: { label: "Solutions", all: "All solutions", allText: "Every service on one Logistics & Supply Chain Platform." },
+  ar: { label: "الحلول", all: "كل الحلول", allText: "كل الخدمات على منصة واحدة للخدمات اللوجستية وسلاسل الإمداد." },
 } satisfies Record<Locale, Record<string, string>>;
 
 /** "Solutions" mega menu: the services ROUTEL runs, by type of business. */

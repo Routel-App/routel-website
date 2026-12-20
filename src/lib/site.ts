@@ -28,13 +28,13 @@ type SiteCopy = {
 };
 
 /** The product line under the wordmark in the navbar and footer. */
-export const logoTagline: Record<Locale, string> = { en: "Maritime & Logistics", ar: "البحري واللوجستي" };
+export const logoTagline: Record<Locale, string> = { en: "Logistics & Supply Chain", ar: "اللوجستيات وسلاسل الإمداد" };
 
 export const siteCopy: Record<Locale, SiteCopy> = {
   en: {
-    tagline: "Maritime & Logistics Operating System",
+    tagline: "Logistics & Supply Chain Platform",
     description:
-      "ROUTEL is the Maritime & Logistics Operating System, with the rules of the trade built in: sea and air freight, consolidation and LCL, customs, documents, finance and accounting on one platform, and an AI assistant that acts after you confirm.",
+      "ROUTEL is a Logistics & Supply Chain Platform with the rules of the trade built in: sea and air freight, consolidation and LCL, customs, documents, finance and accounting in one place, and an AI assistant that acts after you confirm.",
     nav: [
       { label: "AI Assistant", href: "/platform/ai-assistant", hint: "Built into ROUTEL: reads, drafts and acts after you confirm" },
       { label: "Pricing", href: "/pricing" },
@@ -44,9 +44,9 @@ export const siteCopy: Record<Locale, SiteCopy> = {
     aiTagline: "ROUTEL's built-in AI assistant reads, drafts and acts after you confirm",
   },
   ar: {
-    tagline: "نظام التشغيل البحري واللوجستي",
+    tagline: "منصة الخدمات اللوجستية وسلاسل الإمداد",
     description:
-      "ROUTEL نظام التشغيل البحري واللوجستي، وقواعد المهنة مدمجة فيه: الشحن البحري والجوي، والتجميع وLCL، والتخليص الجمركي، والمستندات، والمالية والمحاسبة على منصة واحدة، ومساعد ذكي ينفّذ بعد تأكيدك.",
+      "ROUTEL منصة للخدمات اللوجستية وسلاسل الإمداد، وقواعد المهنة مدمجة فيها: الشحن البحري والجوي، والتجميع وLCL، والتخليص الجمركي، والمستندات، والمالية والمحاسبة في مكان واحد، ومساعد ذكي ينفّذ بعد تأكيدك.",
     nav: [
       { label: "المساعد الذكي", href: "/platform/ai-assistant", hint: "مدمج في ROUTEL: يقرأ ويجهّز وينفّذ بعد تأكيدك" },
       { label: "الأسعار", href: "/pricing" },
