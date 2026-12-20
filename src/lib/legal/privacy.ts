@@ -4,7 +4,7 @@ import { CONTACT_EMAIL, ENTITY, PRIVACY_EMAIL } from "./terms";
 
 /**
  * Privacy policy, written to the personal-data laws of the countries where
- * ROUTEL is offered (Qatar, Saudi Arabia, Malaysia, Indonesia): who we are,
+ * ROUTEL is offered (Qatar, Saudi Arabia, Malaysia, Indonesia, India): who we are,
  * what we collect, why, on what basis, who processes it for us, where it is
  * stored, how long we keep it, and the rights a person has.
  *
@@ -24,10 +24,10 @@ export const privacy: Record<Locale, LegalCopy> = {
   en: {
     metaTitle: "Privacy policy",
     metaDescription:
-      "How ROUTEL collects, uses, stores and protects personal data, under the personal-data laws of Qatar, Saudi Arabia, Malaysia and Indonesia.",
+      "How ROUTEL collects, uses, stores and protects personal data, under the personal-data laws of Qatar, Saudi Arabia, Malaysia, Indonesia and India.",
     eyebrow: "Legal",
     title: "Privacy policy",
-    lead: "This policy explains what personal data ROUTEL collects, why, where it is kept and what rights you have. It is written to meet the personal-data laws of the countries where ROUTEL is offered: Qatar, Saudi Arabia, Malaysia and Indonesia.",
+    lead: "This policy explains what personal data ROUTEL collects, why, where it is kept and what rights you have. It is written to meet the personal-data laws of the countries where ROUTEL is offered: Qatar, Saudi Arabia, Malaysia, Indonesia and India.",
     updated: "Last updated",
     entity: `The data controller for the website and for account data is ${ENTITY} (“ROUTEL”, “we”). For the business data a customer enters into the service, the customer is the controller and ROUTEL is the processor, acting on the customer's instructions.`,
     sections: [
@@ -41,7 +41,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "2. The laws this policy follows",
         body: [
           "This policy is written to meet the personal-data laws of the countries where ROUTEL is offered:",
-          "- Qatar: Law No. 13 of 2016 on Personal Data Privacy Protection.\n- Saudi Arabia: the Personal Data Protection Law (PDPL) and its regulations.\n- Malaysia: the Personal Data Protection Act 2010 (PDPA).\n- Indonesia: Law No. 27 of 2022 on Personal Data Protection (UU PDP).",
+          "- Qatar: Law No. 13 of 2016 on Personal Data Privacy Protection.\n- Saudi Arabia: the Personal Data Protection Law (PDPL) and its regulations.\n- Malaysia: the Personal Data Protection Act 2010 (PDPA).\n- Indonesia: Law No. 27 of 2022 on Personal Data Protection (UU PDP).\n- India: the Digital Personal Data Protection Act, 2023 (DPDP Act) and the rules made under it.",
           "Your rights are those of the law that applies to you, usually the law of the country where you are or where the company that entered your data is registered. Where these laws differ, we follow the one that applies to the data in question.",
         ],
       },
@@ -90,7 +90,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "8. Where your data is kept, and transfers across borders",
         body: [
           "The service and its database run on a Hostinger virtual private server located in Kuala Lumpur, Malaysia. The files you upload and the backups are kept in Cloudflare R2 object storage. Each customer's data is kept in its own database and its own storage, separate from every other customer. A customer on the Enterprise plan can have its own dedicated server, in a location agreed with it.",
-          "So the personal data of people in Qatar, Saudi Arabia or Indonesia is transferred to Malaysia, and some providers (section 7) process data in other countries. We make such transfers only to provide the service, with appropriate safeguards such as standard contractual clauses that protect the data to a level no lower than the applicable law requires, after a transfer risk assessment where the law requires one, and within the conditions that each law sets for transfers outside the country, including the Qatari law, the Saudi PDPL and its transfer regulations, the Malaysian PDPA and the Indonesian UU PDP.",
+          "So the personal data of people in Qatar, Saudi Arabia, Indonesia or India is transferred to Malaysia, and some providers (section 7) process data in other countries. We make such transfers only to provide the service, with appropriate safeguards such as standard contractual clauses that protect the data to a level no lower than the applicable law requires, after a transfer risk assessment where the law requires one, and within the conditions that each law sets for transfers outside the country, including the Qatari law, the Saudi PDPL and its transfer regulations, the Malaysian PDPA, the Indonesian UU PDP and the Indian DPDP Act, which allows transfers abroad except to countries the Government of India restricts.",
         ],
       },
       {
@@ -111,7 +111,8 @@ export const privacy: Record<Locale, LegalCopy> = {
           "Depending on the law that applies to you, you have the right to:",
           "- know how we process your personal data, which this policy sets out;\n- access your personal data and obtain a copy of it in a readable form;\n- ask us to correct, complete or update it;\n- ask us to delete or destroy it when it is no longer needed for the purpose it was collected for, subject to records the law requires us to keep;\n- withdraw consent where our processing relies on it, without affecting what was done before;\n- where your law provides it, object to or limit the processing, or receive your data in a commonly used format.",
           `To exercise a right, write to ${PRIVACY_EMAIL}, if you have an account from the email address on it. We answer within the time limit set by the law that applies to you. If your data was entered by a customer of ours (for example, you are a contact at one of its business partners), we will pass your request to that customer, as the controller, and help it respond.`,
-          "You also have the right to complain to the competent data protection authority in your country, for example: in Qatar, the National Data Privacy Office of the National Cyber Security Agency; in Saudi Arabia, the Saudi Data & AI Authority (SDAIA); in Malaysia, the Personal Data Protection Commissioner (JPDP); in Indonesia, the Ministry of Communication and Digital Affairs (Komdigi), or the personal data protection agency under the UU PDP once established.",
+          "You also have the right to complain to the competent data protection authority in your country, for example: in Qatar, the National Data Privacy Office of the National Cyber Security Agency; in Saudi Arabia, the Saudi Data & AI Authority (SDAIA); in Malaysia, the Personal Data Protection Commissioner (JPDP); in Indonesia, the Ministry of Communication and Digital Affairs (Komdigi), or the personal data protection agency under the UU PDP once established; in India, the Data Protection Board of India, after you have first raised your grievance with us.",
+          `In India, under the DPDP Act you are a “Data Principal” and, for the data we control, we are the “Data Fiduciary”. You may write to ${PRIVACY_EMAIL} with any grievance about your personal data, and we will answer within the time the Act and its rules set. If you are not satisfied, you may then complain to the Data Protection Board of India. You may also nominate another person to exercise your rights if you die or become unable to.`,
           `Data Protection Officer: ${PRIVACY_EMAIL}.`,
         ],
       },
@@ -140,10 +141,10 @@ export const privacy: Record<Locale, LegalCopy> = {
   ar: {
     metaTitle: "سياسة الخصوصية",
     metaDescription:
-      "كيف يجمع ROUTEL البيانات الشخصية ويستخدمها ويحفظها ويحميها، وفق أنظمة وقوانين حماية البيانات الشخصية في قطر والسعودية وماليزيا وإندونيسيا.",
+      "كيف يجمع ROUTEL البيانات الشخصية ويستخدمها ويحفظها ويحميها، وفق أنظمة وقوانين حماية البيانات الشخصية في قطر والسعودية وماليزيا وإندونيسيا والهند.",
     eyebrow: "قانوني",
     title: "سياسة الخصوصية",
-    lead: "تبيّن هذه السياسة ما يجمعه ROUTEL من بيانات شخصية، ولماذا، وأين تُحفظ، وما حقوقك. وهي مكتوبة لتستوفي أنظمة وقوانين حماية البيانات الشخصية في الدول التي يُقدَّم فيها ROUTEL: قطر والمملكة العربية السعودية وماليزيا وإندونيسيا.",
+    lead: "تبيّن هذه السياسة ما يجمعه ROUTEL من بيانات شخصية، ولماذا، وأين تُحفظ، وما حقوقك. وهي مكتوبة لتستوفي أنظمة وقوانين حماية البيانات الشخصية في الدول التي يُقدَّم فيها ROUTEL: قطر والمملكة العربية السعودية وماليزيا وإندونيسيا والهند.",
     updated: "آخر تحديث",
     entity: `جهة التحكم في بيانات الموقع وبيانات الحسابات هي ⁦${ENTITY}⁩ («ROUTEL»، «نحن»). أما بيانات الأعمال التي يُدخلها العميل في الخدمة، فالعميل هو جهة التحكم وROUTEL جهة المعالجة، يعمل وفق تعليمات العميل.`,
     sections: [
@@ -157,7 +158,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "2. الأنظمة والقوانين التي تتبعها هذه السياسة",
         body: [
           "هذه السياسة مكتوبة لتستوفي أنظمة وقوانين حماية البيانات الشخصية في الدول التي يُقدَّم فيها ROUTEL:",
-          "- قطر: القانون رقم (13) لسنة 2016 بشأن حماية خصوصية البيانات الشخصية.\n- المملكة العربية السعودية: نظام حماية البيانات الشخصية ولوائحه.\n- ماليزيا: قانون حماية البيانات الشخصية لسنة 2010 (PDPA).\n- إندونيسيا: القانون رقم 27 لسنة 2022 بشأن حماية البيانات الشخصية (UU PDP).",
+          "- قطر: القانون رقم (13) لسنة 2016 بشأن حماية خصوصية البيانات الشخصية.\n- المملكة العربية السعودية: نظام حماية البيانات الشخصية ولوائحه.\n- ماليزيا: قانون حماية البيانات الشخصية لسنة 2010 (PDPA).\n- إندونيسيا: القانون رقم 27 لسنة 2022 بشأن حماية البيانات الشخصية (UU PDP).\n- الهند: قانون حماية البيانات الشخصية الرقمية لسنة 2023 (DPDP Act) والقواعد الصادرة بموجبه.",
           "وحقوقك هي ما يمنحه النظام أو القانون الذي ينطبق عليك، وهو عادةً قانون الدولة التي أنت فيها أو التي سُجّلت فيها الشركة التي أدخلت بياناتك. وحين تختلف هذه الأنظمة والقوانين، نتبع ما ينطبق منها على البيانات المعنية.",
         ],
       },
@@ -206,7 +207,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "8. أين تُحفظ بياناتك، ونقلها عبر الحدود",
         body: [
           "تعمل الخدمة وقاعدة بياناتها على خادم افتراضي خاص لدى Hostinger في كوالالمبور، ماليزيا. وتُحفظ الملفات التي ترفعها والنسخ الاحتياطية في تخزين Cloudflare R2. وتُحفظ بيانات كل عميل في قاعدة بيانات خاصة به وتخزين خاص به، منفصلة عن كل عميل آخر. ويمكن لعميل خطة المؤسسات أن يكون له خادم خاص به، في موقع يُتفق عليه معه.",
-          "ولذلك تُنقل البيانات الشخصية للأشخاص في قطر أو السعودية أو إندونيسيا إلى ماليزيا، ويعالج بعض المزوّدين (القسم 7) البيانات في دول أخرى. ولا نجري هذا النقل إلا لتقديم الخدمة، مع ضمانات مناسبة مثل البنود التعاقدية القياسية التي تحمي البيانات بمستوى لا يقل عمّا توجبه الأنظمة والقوانين المنطبقة، وبعد تقييم مخاطر النقل حيث يوجبه القانون، وضمن الشروط التي يضعها كل نظام أو قانون للنقل خارج الدولة، ومنها القانون القطري، ونظام حماية البيانات الشخصية السعودي ولائحة نقل البيانات خارج المملكة، وقانون PDPA الماليزي، وقانون UU PDP الإندونيسي.",
+          "ولذلك تُنقل البيانات الشخصية للأشخاص في قطر أو السعودية أو إندونيسيا أو الهند إلى ماليزيا، ويعالج بعض المزوّدين (القسم 7) البيانات في دول أخرى. ولا نجري هذا النقل إلا لتقديم الخدمة، مع ضمانات مناسبة مثل البنود التعاقدية القياسية التي تحمي البيانات بمستوى لا يقل عمّا توجبه الأنظمة والقوانين المنطبقة، وبعد تقييم مخاطر النقل حيث يوجبه القانون، وضمن الشروط التي يضعها كل نظام أو قانون للنقل خارج الدولة، ومنها القانون القطري، ونظام حماية البيانات الشخصية السعودي ولائحة نقل البيانات خارج المملكة، وقانون PDPA الماليزي، وقانون UU PDP الإندونيسي، وقانون DPDP الهندي الذي يجيز النقل إلى الخارج عدا الدول التي تقيّدها حكومة الهند.",
         ],
       },
       {
@@ -227,7 +228,8 @@ export const privacy: Record<Locale, LegalCopy> = {
           "بحسب النظام أو القانون الذي ينطبق عليك، لك الحق في:",
           "- معرفة كيف نعالج بياناتك الشخصية، وهو ما تبيّنه هذه السياسة؛\n- الوصول إلى بياناتك الشخصية والحصول على نسخة منها بصيغة مقروءة؛\n- طلب تصحيحها أو إكمالها أو تحديثها؛\n- طلب حذفها أو إتلافها حين لا تعود لازمة للغرض الذي جُمعت له، مع مراعاة السجلات التي يوجب النظام الاحتفاظ بها؛\n- سحب الموافقة حين تعتمد معالجتنا عليها، دون أثر على ما تم قبل ذلك؛\n- حيث ينص النظام أو القانون الذي ينطبق عليك على ذلك، الاعتراض على المعالجة أو تقييدها، أو الحصول على بياناتك بصيغة شائعة الاستخدام.",
           `لممارسة أي حق، اكتب إلى ${PRIVACY_EMAIL}، ومن عنوان البريد المسجّل في حسابك إن كان لك حساب. ونرد خلال المدة التي يحددها النظام الذي ينطبق عليك. وإن كانت بياناتك قد أُدخلت من عميل لدينا (مثلاً أنت جهة اتصال لدى أحد شركاء أعماله)، فنحيل طلبك إلى ذلك العميل بصفته جهة التحكم ونساعده في الرد.`,
-          "ولك أيضاً الحق في تقديم شكوى إلى الجهة المختصة بحماية البيانات في دولتك، ومنها مثلاً: في قطر، المكتب الوطني لخصوصية البيانات في الوكالة الوطنية للأمن السيبراني؛ وفي السعودية، الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)؛ وفي ماليزيا، مفوّض حماية البيانات الشخصية (JPDP)؛ وفي إندونيسيا، وزارة الاتصالات والشؤون الرقمية (Komdigi)، أو هيئة حماية البيانات الشخصية بموجب قانون UU PDP عند إنشائها.",
+          "ولك أيضاً الحق في تقديم شكوى إلى الجهة المختصة بحماية البيانات في دولتك، ومنها مثلاً: في قطر، المكتب الوطني لخصوصية البيانات في الوكالة الوطنية للأمن السيبراني؛ وفي السعودية، الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا)؛ وفي ماليزيا، مفوّض حماية البيانات الشخصية (JPDP)؛ وفي إندونيسيا، وزارة الاتصالات والشؤون الرقمية (Komdigi)، أو هيئة حماية البيانات الشخصية بموجب قانون UU PDP عند إنشائها؛ وفي الهند، مجلس حماية البيانات في الهند (Data Protection Board of India)، بعد أن ترفع تظلمك إلينا أولاً.",
+          `وفي الهند، بموجب قانون DPDP أنت «صاحب البيانات» (Data Principal)، ونحن، في البيانات التي نتحكم فيها، «أمين البيانات» (Data Fiduciary). ويمكنك أن تكتب إلى ${PRIVACY_EMAIL} بأي تظلم يخص بياناتك الشخصية، فنجيبك خلال المدة التي يحددها القانون وقواعده. وإن لم تقتنع فيمكنك عندئذٍ الشكوى إلى مجلس حماية البيانات في الهند. ويمكنك أيضاً أن تعيّن شخصاً آخر يمارس حقوقك إن توفيت أو عجزت عن ذلك.`,
           `مسؤول حماية البيانات: ${PRIVACY_EMAIL}.`,
         ],
       },

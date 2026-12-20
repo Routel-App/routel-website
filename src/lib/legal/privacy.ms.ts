@@ -9,10 +9,10 @@ import { CONTACT_EMAIL, ENTITY, PRIVACY_EMAIL } from "./terms";
 export const privacyMs: LegalTranslationCopy = {
   metaTitle: "Notis Privasi",
   metaDescription:
-    "Cara ROUTEL mengumpul, menggunakan, menyimpan dan melindungi data peribadi, di bawah undang-undang perlindungan data peribadi Qatar, Arab Saudi, Malaysia dan Indonesia.",
+    "Cara ROUTEL mengumpul, menggunakan, menyimpan dan melindungi data peribadi, di bawah undang-undang perlindungan data peribadi Qatar, Arab Saudi, Malaysia, Indonesia dan India.",
   eyebrow: "Perundangan",
   title: "Notis Privasi",
-  lead: "Notis ini menerangkan data peribadi yang dikumpul oleh ROUTEL, sebabnya, di mana data itu disimpan dan apakah hak anda. Notis ini ditulis untuk mematuhi undang-undang perlindungan data peribadi negara-negara di mana ROUTEL ditawarkan: Qatar, Arab Saudi, Malaysia dan Indonesia.",
+  lead: "Notis ini menerangkan data peribadi yang dikumpul oleh ROUTEL, sebabnya, di mana data itu disimpan dan apakah hak anda. Notis ini ditulis untuk mematuhi undang-undang perlindungan data peribadi negara-negara di mana ROUTEL ditawarkan: Qatar, Arab Saudi, Malaysia, Indonesia dan India.",
   updated: "Kemas kini terakhir",
   entity: `Pengawal Data bagi laman web dan data akaun ialah ${ENTITY} (“ROUTEL”, “kami”). Bagi data perniagaan yang dimasukkan oleh pelanggan ke dalam perkhidmatan, pelanggan ialah Pengawal Data dan ROUTEL ialah Pemproses Data, yang bertindak atas arahan pelanggan.`,
   prevails:
@@ -28,7 +28,7 @@ export const privacyMs: LegalTranslationCopy = {
       title: "2. Undang-undang yang dipatuhi oleh notis ini",
       body: [
         "Notis ini ditulis untuk mematuhi undang-undang perlindungan data peribadi negara-negara di mana ROUTEL ditawarkan:",
-        "- Qatar: Undang-Undang No. 13 Tahun 2016 mengenai Perlindungan Privasi Data Peribadi.\n- Arab Saudi: Undang-Undang Perlindungan Data Peribadi (PDPL) dan peraturan-peraturannya.\n- Malaysia: Akta Perlindungan Data Peribadi 2010 (PDPA).\n- Indonesia: Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).",
+        "- Qatar: Undang-Undang No. 13 Tahun 2016 mengenai Perlindungan Privasi Data Peribadi.\n- Arab Saudi: Undang-Undang Perlindungan Data Peribadi (PDPL) dan peraturan-peraturannya.\n- Malaysia: Akta Perlindungan Data Peribadi 2010 (PDPA).\n- Indonesia: Undang-Undang No. 27 Tahun 2022 tentang Pelindungan Data Pribadi (UU PDP).\n- India: Akta Perlindungan Data Peribadi Digital 2023 (DPDP Act) dan kaedah-kaedah yang dibuat di bawahnya.",
         "Hak anda ialah hak di bawah undang-undang yang terpakai kepada anda, lazimnya undang-undang negara tempat anda berada atau tempat syarikat yang memasukkan data anda didaftarkan. Jika undang-undang ini berbeza, kami mematuhi undang-undang yang terpakai kepada data berkenaan.",
       ],
     },
@@ -77,7 +77,7 @@ export const privacyMs: LegalTranslationCopy = {
       title: "8. Tempat data anda disimpan, dan pemindahan rentas sempadan",
       body: [
         "Perkhidmatan dan pangkalan datanya dijalankan pada pelayan peribadi maya Hostinger yang terletak di Kuala Lumpur, Malaysia. Fail yang anda muat naik dan sandaran disimpan dalam storan objek Cloudflare R2. Data setiap pelanggan disimpan dalam pangkalan data dan storannya sendiri, berasingan daripada setiap pelanggan lain. Pelanggan pelan Enterprise boleh mempunyai pelayan khususnya sendiri, di lokasi yang dipersetujui dengannya.",
-        "Oleh itu, data peribadi orang di Qatar, Arab Saudi atau Indonesia dipindahkan ke Malaysia, dan sesetengah penyedia (seksyen 7) memproses data di negara lain. Kami membuat pemindahan sedemikian hanya untuk menyediakan perkhidmatan, dengan perlindungan yang sewajarnya seperti fasal kontrak standard yang melindungi data pada tahap yang tidak lebih rendah daripada yang dikehendaki oleh undang-undang yang terpakai, selepas penilaian risiko pemindahan jika dikehendaki oleh undang-undang, dan dalam syarat yang ditetapkan oleh setiap undang-undang bagi pemindahan ke luar negara, termasuk undang-undang Qatar, PDPL Arab Saudi dan peraturan pemindahannya, PDPA Malaysia dan UU PDP Indonesia.",
+        "Oleh itu, data peribadi orang di Qatar, Arab Saudi, Indonesia atau India dipindahkan ke Malaysia, dan sesetengah penyedia (seksyen 7) memproses data di negara lain. Kami membuat pemindahan sedemikian hanya untuk menyediakan perkhidmatan, dengan perlindungan yang sewajarnya seperti fasal kontrak standard yang melindungi data pada tahap yang tidak lebih rendah daripada yang dikehendaki oleh undang-undang yang terpakai, selepas penilaian risiko pemindahan jika dikehendaki oleh undang-undang, dan dalam syarat yang ditetapkan oleh setiap undang-undang bagi pemindahan ke luar negara, termasuk undang-undang Qatar, PDPL Arab Saudi dan peraturan pemindahannya, PDPA Malaysia, UU PDP Indonesia dan DPDP Act India, yang membenarkan pemindahan ke luar negara kecuali ke negara yang disekat oleh Kerajaan India.",
       ],
     },
     {
@@ -98,7 +98,8 @@ export const privacyMs: LegalTranslationCopy = {
         "Bergantung pada undang-undang yang terpakai kepada anda, anda berhak untuk:",
         "- mengetahui cara kami memproses data peribadi anda, seperti yang dinyatakan dalam notis ini;\n- mengakses data peribadi anda dan mendapatkan salinannya dalam bentuk yang boleh dibaca;\n- meminta kami membetulkan, melengkapkan atau mengemas kininya;\n- meminta kami memadam atau memusnahkannya apabila ia tidak lagi diperlukan bagi tujuan ia dikumpul, tertakluk kepada rekod yang dikehendaki oleh undang-undang untuk kami simpan;\n- menarik balik persetujuan jika pemprosesan kami bergantung padanya, tanpa menjejaskan apa yang telah dilakukan sebelum itu;\n- jika diperuntukkan oleh undang-undang anda, membantah atau mengehadkan pemprosesan, atau menerima data anda dalam format yang lazim digunakan.",
         `Untuk menggunakan sesuatu hak, tulis kepada ${PRIVACY_EMAIL}, dan jika anda mempunyai akaun, daripada alamat e-mel akaun itu. Kami menjawab dalam had masa yang ditetapkan oleh undang-undang yang terpakai kepada anda. Jika data anda dimasukkan oleh pelanggan kami (contohnya, anda ialah orang hubungan di salah satu rakan niaganya), kami akan memanjangkan permintaan anda kepada pelanggan itu, sebagai Pengawal Data, dan membantunya menjawab.`,
-        "Anda juga berhak membuat aduan kepada pihak berkuasa perlindungan data yang berwibawa di negara anda, contohnya: di Qatar, Pejabat Privasi Data Kebangsaan di bawah Agensi Keselamatan Siber Kebangsaan; di Arab Saudi, Pihak Berkuasa Data dan Kecerdasan Buatan Saudi (SDAIA); di Malaysia, Pesuruhjaya Perlindungan Data Peribadi (JPDP); di Indonesia, Kementerian Komunikasi dan Digital (Komdigi), atau agensi perlindungan data peribadi di bawah UU PDP setelah ditubuhkan.",
+        "Anda juga berhak membuat aduan kepada pihak berkuasa perlindungan data yang berwibawa di negara anda, contohnya: di Qatar, Pejabat Privasi Data Kebangsaan di bawah Agensi Keselamatan Siber Kebangsaan; di Arab Saudi, Pihak Berkuasa Data dan Kecerdasan Buatan Saudi (SDAIA); di Malaysia, Pesuruhjaya Perlindungan Data Peribadi (JPDP); di Indonesia, Kementerian Komunikasi dan Digital (Komdigi), atau agensi perlindungan data peribadi di bawah UU PDP setelah ditubuhkan; di India, Lembaga Perlindungan Data India (Data Protection Board of India), selepas anda terlebih dahulu mengemukakan rungutan anda kepada kami.",
+        `Di India, di bawah DPDP Act anda ialah “Data Principal” dan, bagi data yang kami kawal, kami ialah “Data Fiduciary”. Anda boleh menulis kepada ${PRIVACY_EMAIL} dengan sebarang rungutan tentang data peribadi anda, dan kami akan menjawab dalam tempoh yang ditetapkan oleh akta dan kaedah-kaedahnya. Jika anda tidak berpuas hati, anda boleh membuat aduan kepada Lembaga Perlindungan Data India. Anda juga boleh melantik seseorang lain untuk menggunakan hak anda jika anda meninggal dunia atau tidak berupaya.`,
         `Pegawai Perlindungan Data: ${PRIVACY_EMAIL}.`,
       ],
     },
