@@ -82,7 +82,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "7. Who processes data for us",
         body: [
           "We use these providers, under their data-processing terms and limited to the purpose named:",
-          "- Hostinger: the virtual private server (VPS) that runs the service and its database.\n- Cloudflare: R2 object storage for the files you upload and for backups, and DNS.\n- Clerk: sign-in and account security.\n- OpenAI: AI processing, as described in section 5.\n- Microsoft or Zoho: only if a mailbox from that provider is connected, and only through the access granted.\n- Vercel: hosting of the website routel.app, including its server logs.\n- Google (Google Analytics): visit statistics for the website routel.app.",
+          "- Hostinger: the virtual private server (VPS) that runs the service and its database.\n- Cloudflare: R2 object storage for the files you upload and for backups, and DNS.\n- Clerk: sign-in and account security.\n- OpenAI: AI processing, as described in section 5.\n- Microsoft or Zoho: only if a mailbox from that provider is connected, and only through the access granted.\n- Vercel: hosting of the website routel.app, including its server logs.\n- Google (Google Analytics): visit statistics for the website routel.app.\n- Zoho: our company e-mail, which receives the demo requests and messages you send us.",
           "We disclose personal data to no one else, except when the law requires it or to protect the service and its users from harm.",
         ],
       },
@@ -119,7 +119,7 @@ export const privacy: Record<Locale, LegalCopy> = {
       {
         title: "12. Cookies",
         body: [
-          "The website uses Google Analytics to measure visits: which pages are opened, from where, and on what kind of device. Google sets analytics cookies for this and processes the statistics for us; it does not receive your name or anything you type into a form. The application uses the sign-in cookies set by Clerk to keep you signed in. Neither uses advertising cookies.",
+          "The website uses Google Analytics to measure visits: which pages are opened, from where, and on what kind of device. Google sets analytics cookies for this and processes the statistics for us; it does not receive your name or anything you type into a form. The application uses the sign-in cookies set by Clerk to keep you signed in. Neither uses advertising cookies. The website also remembers, for the length of your visit only, the campaign link you arrived by (for example an ad's tags), so that a demo request can say which campaign it came from; it reaches us only if you send a demo request.",
         ],
       },
       {
@@ -199,7 +199,7 @@ export const privacy: Record<Locale, LegalCopy> = {
         title: "7. من يعالج البيانات نيابة عنا",
         body: [
           "نستعين بالمزوّدين التاليين، وفق شروط معالجة البيانات لديهم، وكلٌّ منهم محصور في الغرض المذكور:",
-          "- Hostinger: الخادم الافتراضي الخاص (VPS) الذي تعمل عليه الخدمة وقاعدة بياناتها.\n- Cloudflare: تخزين الكائنات R2 للملفات التي ترفعها وللنسخ الاحتياطية، وخدمة DNS.\n- Clerk: تسجيل الدخول وأمان الحسابات.\n- OpenAI: معالجة الذكاء الاصطناعي، كما في القسم 5.\n- Microsoft أو Zoho: فقط إن رُبط صندوق بريد من ذلك المزوّد، وفي حدود الصلاحية الممنوحة.\n- Vercel: استضافة الموقع routel.app وسجلات خادمه.\n- Google (Google Analytics): إحصاءات زيارات الموقع routel.app",
+          "- Hostinger: الخادم الافتراضي الخاص (VPS) الذي تعمل عليه الخدمة وقاعدة بياناتها.\n- Cloudflare: تخزين الكائنات R2 للملفات التي ترفعها وللنسخ الاحتياطية، وخدمة DNS.\n- Clerk: تسجيل الدخول وأمان الحسابات.\n- OpenAI: معالجة الذكاء الاصطناعي، كما في القسم 5.\n- Microsoft أو Zoho: فقط إن رُبط صندوق بريد من ذلك المزوّد، وفي حدود الصلاحية الممنوحة.\n- Vercel: استضافة الموقع routel.app وسجلات خادمه.\n- Google (Google Analytics): إحصاءات زيارات الموقع routel.app\n- Zoho: بريد شركتنا، الذي يستقبل طلبات العرض والرسائل التي ترسلها إلينا.",
           "ولا نفصح عن بيانات شخصية لأي جهة أخرى، إلا حين يوجب النظام ذلك أو لحماية الخدمة ومستخدميها من الضرر.",
         ],
       },
@@ -236,7 +236,7 @@ export const privacy: Record<Locale, LegalCopy> = {
       {
         title: "12. ملفات تعريف الارتباط",
         body: [
-          "يستخدم الموقع Google Analytics لقياس الزيارات: أي الصفحات تُفتح، ومن أين، وعلى أي نوع من الأجهزة. ويضع Google لذلك ملفات تعريف ارتباط للإحصاءات ويعالج الإحصاءات نيابة عنا، ولا يصله اسمك ولا ما تكتبه في أي نموذج. ويستخدم التطبيق ملفات تسجيل الدخول التي يضعها Clerk لإبقائك مسجّل الدخول. ولا يستخدم أيٌّ منهما ملفات إعلانية.",
+          "يستخدم الموقع Google Analytics لقياس الزيارات: أي الصفحات تُفتح، ومن أين، وعلى أي نوع من الأجهزة. ويضع Google لذلك ملفات تعريف ارتباط للإحصاءات ويعالج الإحصاءات نيابة عنا، ولا يصله اسمك ولا ما تكتبه في أي نموذج. ويستخدم التطبيق ملفات تسجيل الدخول التي يضعها Clerk لإبقائك مسجّل الدخول. ولا يستخدم أيٌّ منهما ملفات إعلانية. ويتذكر الموقع كذلك، طوال زيارتك فقط، رابط الحملة الذي وصلتَ منه (كوسوم الإعلان مثلاً) ليبيّن طلب العرض أي حملة جاءت به؛ ولا يصلنا إلا إن أرسلتَ طلباً.",
         ],
       },
       {

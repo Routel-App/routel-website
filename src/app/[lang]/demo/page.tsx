@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/motion/reveal";
@@ -55,7 +56,7 @@ const copy = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await getLocale()];
-  return { title: t.metaTitle, description: t.metaDescription };
+  return { title: t.metaTitle, description: t.metaDescription, alternates: await pageAlternates("/demo") };
 }
 
 export default async function DemoPage(props: PageProps<"/[lang]/demo">) {

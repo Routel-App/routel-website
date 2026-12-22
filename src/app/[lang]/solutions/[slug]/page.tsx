@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getServices, serviceSlugs } from "@/lib/services";
 import { servicePagesEn } from "@/lib/service-pages/en";
@@ -19,7 +20,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/solutions/[slug
   const { slug } = await props.params;
   const content = pages[await getLocale()][slug];
   if (!content) return {};
-  return { title: content.metaTitle, description: content.metaDescription };
+  return { title: content.metaTitle, description: content.metaDescription, alternates: await pageAlternates(`/solutions/${slug}`) };
 }
 
 export default async function ServicePage(props: PageProps<"/[lang]/solutions/[slug]">) {

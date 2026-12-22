@@ -9,7 +9,12 @@ export const site = {
    * Latin script on the Arabic pages too. "ROUTEL" stays the short brand.
    */
   legalName: "ROUTEL – Logistics & Supply Chain Platform",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://routel.app",
+  /**
+   * The public address, with www: routel.app (no www) redirects to it, so it is
+   * the one address every canonical link, sitemap entry and share image uses.
+   * A NEXT_PUBLIC_SITE_URL that names the bare domain is read as the www one.
+   */
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.routel.app").replace(/^(https?:\/\/)routel\.app/, "$1www.routel.app").replace(/\/$/, ""),
   cta: { href: "/demo" },
   /** The public contact address, shown in the footer and on the About page. */
   email: "info@routel.app",

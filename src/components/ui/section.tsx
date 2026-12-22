@@ -65,6 +65,8 @@ type HeadingProps = {
   align?: "left" | "center";
   tone?: "light" | "dark";
   className?: string;
+  /** The heading level: h2 by default; a page's own title is its h1. */
+  as?: "h1" | "h2";
 };
 
 export function SectionHeading({
@@ -75,6 +77,7 @@ export function SectionHeading({
   align = "center",
   tone = "light",
   className,
+  as: Tag = "h2",
 }: HeadingProps) {
   const dark = tone === "dark";
   return (
@@ -84,14 +87,14 @@ export function SectionHeading({
           {eyebrow}
         </Eyebrow>
       ) : null}
-      <h2
+      <Tag
         className={cn(
           "font-display text-balance text-3xl font-bold leading-[1.08] sm:text-4xl lg:text-[2.75rem]",
           dark ? "text-white" : "text-ink-900",
         )}
       >
         {title}
-      </h2>
+      </Tag>
       {description ? (
         <p className={cn("mt-4 text-pretty text-base leading-relaxed sm:text-lg", dark ? "text-white/70" : "text-fog-600")}>
           {description}

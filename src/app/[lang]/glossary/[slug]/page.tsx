@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/ui/container";
 import { GlossaryTermPage } from "@/components/docs/glossary-term-page";
@@ -16,7 +17,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/glossary/[slug]
   const locale = await getLocale();
   const term = readGlossaryTerm(slug, locale);
   if (!term) return {};
-  return { title: `${term.frontmatter.term} · ${locale === "ar" ? "المصطلحات" : "Glossary"}`, description: term.frontmatter.description };
+  return { title: `${term.frontmatter.term} · ${locale === "ar" ? "المصطلحات" : "Glossary"}`, description: term.frontmatter.description, alternates: await pageAlternates(`/glossary/${slug}`) };
 }
 
 export default async function GlossarySlugPage(props: PageProps<"/[lang]/glossary/[slug]">) {

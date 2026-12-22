@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import Link from "@/components/i18n/link";
 import { ArrowUpRight } from "lucide-react";
 import { Section, SectionHeading } from "@/components/ui/section";
@@ -84,7 +85,7 @@ const copy = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await getLocale()];
-  return { title: t.metaTitle, description: t.metaDescription };
+  return { title: t.metaTitle, description: t.metaDescription, alternates: await pageAlternates("/platform") };
 }
 
 export default async function PlatformIndexPage() {

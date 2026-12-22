@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
@@ -37,7 +38,7 @@ function headline(title: string) {
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getLocale();
   const { frontmatter } = readFeatures(locale);
-  return { title: copy[locale].metaTitle, description: frontmatter.lead };
+  return { title: copy[locale].metaTitle, description: frontmatter.lead, alternates: await pageAlternates("/features") };
 }
 
 export default async function FeaturesPage() {

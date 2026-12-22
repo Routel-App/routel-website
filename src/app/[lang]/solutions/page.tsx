@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import Link from "@/components/i18n/link";
 import { ArrowRight, ArrowUpRight, Bot } from "lucide-react";
 import { Section, SectionHeading, Eyebrow } from "@/components/ui/section";
@@ -57,7 +58,7 @@ const copy = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await getLocale()];
-  return { title: t.metaTitle, description: t.metaDescription };
+  return { title: t.metaTitle, description: t.metaDescription, alternates: await pageAlternates("/solutions") };
 }
 
 function ServiceCard({ s, t }: { s: Service; t: (typeof copy)["en"] }) {

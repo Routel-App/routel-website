@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import Link from "@/components/i18n/link";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { RevealGroup, RevealItem } from "@/components/motion/reveal";
@@ -27,7 +28,7 @@ const copy = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await getLocale()];
-  return { title: t.metaTitle, description: t.metaDescription };
+  return { title: t.metaTitle, description: t.metaDescription, alternates: await pageAlternates("/glossary") };
 }
 
 /** Index letter for a term. Arabic terms are filed under the letter after the definite article "ال". */
@@ -51,6 +52,7 @@ export default async function GlossaryIndexPage() {
   return (
     <Section className="pb-20 pt-16 sm:pt-24">
       <SectionHeading
+        as="h1"
         eyebrow={text.eyebrow}
         title={text.title}
         description={text.description}
