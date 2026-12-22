@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { getModules } from "@/lib/modules";
 import { getPlatformContent, platformContent } from "@/lib/platform-content";
@@ -15,7 +16,7 @@ export async function generateMetadata(props: PageProps<"/[lang]/platform/[slug]
   const { slug } = await props.params;
   const content = getPlatformContent(await getLocale())[slug];
   if (!content) return {};
-  return { title: content.title, description: content.description };
+  return { title: content.title, description: content.description, alternates: await pageAlternates(`/platform/${slug}`) };
 }
 
 export default async function PlatformSlugPage(props: PageProps<"/[lang]/platform/[slug]">) {

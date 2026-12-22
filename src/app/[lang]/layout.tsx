@@ -14,6 +14,7 @@ import { getLocale } from "@/lib/locale-server";
 import { LocaleProvider } from "@/components/i18n/locale-provider";
 import { Navbar } from "@/components/site/navbar";
 import { Footer } from "@/components/site/footer";
+import { AttributionCapture } from "@/components/site/attribution-capture";
 
 export const dynamicParams = false;
 
@@ -41,7 +42,6 @@ export async function generateMetadata(): Promise<Metadata> {
       siteName: site.name,
       title,
       description: copy.description,
-      url: locale === "en" ? site.url : `${site.url}/${locale}`,
       locale: locale === "ar" ? "ar_SA" : "en_US",
       images: [image],
     },
@@ -66,6 +66,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       </head>
       <body className="flex min-h-full flex-col">
         <LocaleProvider locale={locale}>
+          <AttributionCapture />
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />

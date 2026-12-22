@@ -69,7 +69,7 @@ export const privacyMs: LegalTranslationCopy = {
       title: "7. Pihak yang memproses data bagi pihak kami",
       body: [
         "Kami menggunakan penyedia berikut, di bawah terma pemprosesan data mereka dan terhad kepada tujuan yang dinyatakan:",
-        "- Hostinger: pelayan peribadi maya (VPS) yang menjalankan perkhidmatan dan pangkalan datanya.\n- Cloudflare: storan objek R2 bagi fail yang anda muat naik dan bagi sandaran, serta DNS.\n- Clerk: log masuk dan keselamatan akaun.\n- OpenAI: pemprosesan AI, seperti yang diterangkan dalam seksyen 5.\n- Microsoft atau Zoho: hanya jika peti mel daripada penyedia itu disambungkan, dan hanya melalui akses yang diberikan.\n- Vercel: pengehosan laman web routel.app, termasuk log pelayannya.\n- Google (Google Analytics): statistik lawatan laman web routel.app.",
+        "- Hostinger: pelayan peribadi maya (VPS) yang menjalankan perkhidmatan dan pangkalan datanya.\n- Cloudflare: storan objek R2 bagi fail yang anda muat naik dan bagi sandaran, serta DNS.\n- Clerk: log masuk dan keselamatan akaun.\n- OpenAI: pemprosesan AI, seperti yang diterangkan dalam seksyen 5.\n- Microsoft atau Zoho: hanya jika peti mel daripada penyedia itu disambungkan, dan hanya melalui akses yang diberikan.\n- Vercel: pengehosan laman web routel.app, termasuk log pelayannya.\n- Google (Google Analytics): statistik lawatan laman web routel.app.\n- Zoho: e-mel syarikat kami, yang menerima permintaan demo dan mesej yang anda hantar kepada kami.",
         "Kami tidak mendedahkan data peribadi kepada pihak lain, kecuali apabila dikehendaki oleh undang-undang atau untuk melindungi perkhidmatan dan penggunanya daripada kemudaratan.",
       ],
     },
@@ -106,7 +106,7 @@ export const privacyMs: LegalTranslationCopy = {
     {
       title: "12. Kuki",
       body: [
-        "Laman web menggunakan Google Analytics untuk mengukur lawatan: halaman yang dibuka, dari mana, dan pada jenis peranti apa. Google menetapkan kuki analitik untuk tujuan ini dan memproses statistik bagi pihak kami; ia tidak menerima nama anda atau apa-apa yang anda taip dalam borang. Aplikasi menggunakan kuki log masuk yang ditetapkan oleh Clerk untuk memastikan anda kekal log masuk. Kedua-duanya tidak menggunakan kuki pengiklanan.",
+        "Laman web menggunakan Google Analytics untuk mengukur lawatan: halaman yang dibuka, dari mana, dan pada jenis peranti apa. Google menetapkan kuki analitik untuk tujuan ini dan memproses statistik bagi pihak kami; ia tidak menerima nama anda atau apa-apa yang anda taip dalam borang. Aplikasi menggunakan kuki log masuk yang ditetapkan oleh Clerk untuk memastikan anda kekal log masuk. Kedua-duanya tidak menggunakan kuki pengiklanan. Laman web juga mengingati, sepanjang lawatan anda sahaja, pautan kempen yang anda gunakan untuk tiba (contohnya teg iklan), supaya permintaan demo dapat menyatakan kempen mana yang membawanya; ia hanya sampai kepada kami jika anda menghantar permintaan demo.",
       ],
     },
     {

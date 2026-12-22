@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 import { Section, SectionHeading } from "@/components/ui/section";
 import { Faq, type FaqItem } from "@/components/ui/faq";
 import { PricingTiers } from "@/components/pricing/pricing-tiers";
@@ -109,7 +110,7 @@ const copy = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = copy[await getLocale()];
-  return { title: t.metaTitle, description: t.metaDescription };
+  return { title: t.metaTitle, description: t.metaDescription, alternates: await pageAlternates("/pricing") };
 }
 
 export default async function PricingPage() {
@@ -117,7 +118,7 @@ export default async function PricingPage() {
   return (
     <>
       <Section className="pb-10 pt-16 sm:pt-24">
-        <SectionHeading eyebrow={t.eyebrow} title={t.title} description={t.description} />
+        <SectionHeading as="h1" eyebrow={t.eyebrow} title={t.title} description={t.description} />
         <div className="mt-14">
           <PricingTiers />
         </div>

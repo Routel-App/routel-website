@@ -4,7 +4,7 @@ import { site } from "@/lib/site";
 
 export const ENTITY = site.legalName;
 export const PRIVACY_EMAIL = "privacy@routel.app";
-export const LEGAL_UPDATED = "2026-12-20";
+export const LEGAL_UPDATED = "2026-12-22";
 export const CONTACT_EMAIL = site.email;
 
 /**
