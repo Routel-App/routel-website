@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { RevealGroup, RevealItem } from "@/components/motion/reveal";
@@ -35,23 +35,38 @@ function TierCard({ t, currency, badge }: { t: Tier; currency: Currency; badge?:
 
 /**
  * The plan cards with the price list switch: US dollars for every market,
- * Saudi riyals for Saudi Arabia. Arabic opens on riyals, English on
- * dollars; either
- * list is one click away.
+ * Saudi riyals for Saudi Arabia and Qatari riyals for Qatar. The list opens
+ * on `initial`; a visitor connecting from Qatar is moved to the Qatari list
+ * (unless they have already picked one), and any list is one click away.
  */
 export function PricingGrid({ t, initial }: { t: Copy; initial: Currency }) {
   const [currency, setCurrency] = useState<Currency>(initial);
+  const picked = useRef(false);
+
+  useEffect(() => {
+    const ctrl = new AbortController();
+    fetch("/api/country", { signal: ctrl.signal })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: { country?: string } | null) => {
+        if (d?.country === "QA" && !picked.current) setCurrency("qar");
+      })
+      .catch(() => {});
+    return () => ctrl.abort();
+  }, []);
   return (
     <div>
       <div className="mb-8 flex flex-col items-center gap-2">
         <div role="radiogroup" aria-label={t.currencyNote} className="inline-flex rounded-full bg-fog-100 p-1 ring-1 ring-fog-200">
-          {(["usd", "sar"] as const).map((c) => (
+          {(["usd", "sar", "qar"] as const).map((c) => (
             <button
               key={c}
               type="button"
               role="radio"
               aria-checked={currency === c}
-              onClick={() => setCurrency(c)}
+              onClick={() => {
+                picked.current = true;
+                setCurrency(c);
+              }}
               className={cn(
                 "rounded-full px-4 py-1.5 text-[13px] font-semibold transition-colors",
                 currency === c ? "bg-ink-900 text-white shadow-card" : "text-fog-600 hover:text-ink-900",

@@ -8,8 +8,8 @@ export type Tier = {
   slug: string;
   name: string;
   who: string;
-  /** The price in each list: US dollars, and Saudi riyals for Saudi Arabia. */
-  price: { sar: string; usd: string };
+  /** The price in each list: US dollars, Saudi riyals for Saudi Arabia, and Qatari riyals for Qatar (the same figures as the Saudi list). */
+  price: { sar: string; qar: string; usd: string };
   period: string;
   features: string[];
   cta: string;
@@ -17,7 +17,7 @@ export type Tier = {
   highlighted?: boolean;
 };
 
-export type Currency = "sar" | "usd";
+export type Currency = "sar" | "qar" | "usd";
 
 export type Copy = {
   tiers: Tier[];
@@ -37,7 +37,9 @@ export type Copy = {
  * system repository: structure approved by the founder on 2026-11-18). That
  * file is the source of truth: when it changes, change this one to match,
  * in both languages. Prices are in Saudi riyals, as that file gives them, and
- * in US dollars; Qatar is billed in Qatari riyals at the USD price.
+ * in US dollars; Qatar has its own list in Qatari riyals, with the same
+ * figures as the Saudi one (set by the founder on 2026-12-23; the central
+ * file still says Qatar is billed at the USD price).
  * Plans differ by activities and by what costs us (AI, a dedicated server,
  * government links), never by the number of users.
  */
@@ -48,7 +50,7 @@ const copy: Record<Locale, Copy> = {
         slug: "free",
         name: "Free",
         who: "A first look, on real work.",
-        price: { sar: "⃁ 0", usd: "$0" },
+        price: { sar: "⃁ 0", qar: "QAR 0", usd: "$0" },
         period: "free version",
         features: [
           "One activity: sea, air or land transport",
@@ -66,7 +68,7 @@ const copy: Record<Locale, Copy> = {
         slug: "basic",
         name: "Basic",
         who: "A company with one activity.",
-        price: { sar: "⃁ 699", usd: "$199" },
+        price: { sar: "⃁ 699", qar: "QAR 699", usd: "$199" },
         period: "per month",
         features: [
           "One activity: sea, air, land transport or warehouse",
@@ -81,7 +83,7 @@ const copy: Record<Locale, Copy> = {
         slug: "growth",
         name: "Growth",
         who: "A company with more than one activity.",
-        price: { sar: "⃁ 1,799", usd: "$499" },
+        price: { sar: "⃁ 1,799", qar: "QAR 1,799", usd: "$499" },
         period: "per month",
         features: [
           "Every freight and logistics activity: sea, air, consolidation and LCL, arrival notice and delivery order, land transport, warehouse, and inventory (3PL)",
@@ -98,7 +100,7 @@ const copy: Record<Locale, Copy> = {
         slug: "carrier",
         name: "Carrier & Agencies",
         who: "NVOCCs, shipping agencies and customs brokers.",
-        price: { sar: "⃁ 3,299", usd: "$899" },
+        price: { sar: "⃁ 3,299", qar: "QAR 3,299", usd: "$899" },
         period: "per month",
         features: [
           "Everything in Growth",
@@ -114,7 +116,7 @@ const copy: Record<Locale, Copy> = {
         slug: "enterprise",
         name: "Enterprise",
         who: "Groups and branches, and anyone who needs a dedicated server.",
-        price: { sar: "From ⃁ 5,499", usd: "From $1,499" },
+        price: { sar: "From ⃁ 5,499", qar: "From QAR 5,499", usd: "From $1,499" },
         period: "per month",
         features: [
           "Every activity",
@@ -128,8 +130,8 @@ const copy: Record<Locale, Copy> = {
         href: "/demo?plan=enterprise",
       },
     ],
-    currency: { sar: "Saudi Arabia · SAR", usd: "USD" },
-    currencyNote: "Prices in US dollars, and in Saudi riyals for Saudi Arabia. In Qatar, plans are billed in Qatari riyals (QAR) at the equivalent of the USD price.",
+    currency: { sar: "Saudi Arabia · SAR", qar: "Qatar · QAR", usd: "USD" },
+    currencyNote: "Prices in US dollars, in Saudi riyals for Saudi Arabia, and in Qatari riyals (QAR) for Qatar.",
     badge: "Recommended",
     essentialsTitle: "The essentials, in every paid plan",
     essentials: [
@@ -165,7 +167,7 @@ const copy: Record<Locale, Copy> = {
         slug: "free",
         name: "المجانية",
         who: "نظرة أولى، على عمل حقيقي.",
-        price: { sar: "⁦⃁ 0⁩", usd: "⁦$ 0⁩" },
+        price: { sar: "⁦⃁ 0⁩", qar: "⁦QAR 0⁩", usd: "⁦$ 0⁩" },
         period: "نسخة مجانية",
         features: [
           "نشاط واحد: بحري أو جوي أو نقل بري",
@@ -183,7 +185,7 @@ const copy: Record<Locale, Copy> = {
         slug: "basic",
         name: "الأساسية",
         who: "شركة بنشاط واحد.",
-        price: { sar: "⁦⃁ 699⁩", usd: "⁦$ 199⁩" },
+        price: { sar: "⁦⃁ 699⁩", qar: "⁦QAR 699⁩", usd: "⁦$ 199⁩" },
         period: "شهرياً",
         features: [
           "نشاط واحد: بحري أو جوي أو نقل بري أو مستودع",
@@ -198,7 +200,7 @@ const copy: Record<Locale, Copy> = {
         slug: "growth",
         name: "النمو والتوسع",
         who: "شركة بأكثر من نشاط.",
-        price: { sar: "⁦⃁ 1,799⁩", usd: "⁦$ 499⁩" },
+        price: { sar: "⁦⃁ 1,799⁩", qar: "⁦QAR 1,799⁩", usd: "⁦$ 499⁩" },
         period: "شهرياً",
         features: [
           "كل أنشطة الشحن واللوجستيات: البحري، والجوي، والتجميع LCL، وإشعار الوصول وإذن التسليم، والنقل البري، والمستودع، والمخزون (3PL)",
@@ -215,7 +217,7 @@ const copy: Record<Locale, Copy> = {
         slug: "carrier",
         name: "الناقل والوكالات",
         who: "NVOCC والوكالات الملاحية والمخلّصون.",
-        price: { sar: "⁦⃁ 3,299⁩", usd: "⁦$ 899⁩" },
+        price: { sar: "⁦⃁ 3,299⁩", qar: "⁦QAR 3,299⁩", usd: "⁦$ 899⁩" },
         period: "شهرياً",
         features: [
           "كل ما في النمو والتوسع",
@@ -231,7 +233,7 @@ const copy: Record<Locale, Copy> = {
         slug: "enterprise",
         name: "المؤسسات",
         who: "المجموعات والفروع، ومن يحتاج خادماً خاصاً.",
-        price: { sar: "من ⁦⃁ 5,499⁩", usd: "من ⁦$ 1,499⁩" },
+        price: { sar: "من ⁦⃁ 5,499⁩", qar: "من ⁦QAR 5,499⁩", usd: "من ⁦$ 1,499⁩" },
         period: "شهرياً",
         features: [
           "كل الأنشطة",
@@ -245,8 +247,8 @@ const copy: Record<Locale, Copy> = {
         href: "/demo?plan=enterprise",
       },
     ],
-    currency: { sar: "السعودية · ريال سعودي", usd: "دولار" },
-    currencyNote: "الأسعار بالدولار الأمريكي، وبالريال السعودي للسعودية. وفي قطر تُفوتر الخطط بالريال القطري (QAR) بما يعادل سعرها بالدولار.",
+    currency: { sar: "السعودية · ريال سعودي", qar: "قطر · ريال قطري", usd: "دولار" },
+    currencyNote: "الأسعار بالدولار الأمريكي، وبالريال السعودي للسعودية، وبالريال القطري لقطر.",
     badge: "الموصى بها",
     essentialsTitle: "الأساسيات في كل الخطط المدفوعة",
     essentials: [

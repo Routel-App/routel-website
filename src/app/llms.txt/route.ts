@@ -25,7 +25,7 @@ ${services}
 - [All modules](${site.url}/platform): bookings, quotations, Bills of Lading, invoicing, accounting and more.
 - [The AI assistant](${site.url}/platform/ai-assistant): built in; search records, read PDFs, images and rate sheets and propose bookings, invoices or rates by chatting, in any language. Every write stops as a proposal a person has to confirm.
 - [Features](${site.url}/features)
-- [Pricing](${site.url}/pricing): published prices in US dollars (and Saudi riyals for Saudi Arabia), unlimited users on paid plans, no implementation fees, a 14-day free trial.
+- [Pricing](${site.url}/pricing): published prices in US dollars (and Saudi or Qatari riyals for those two countries), unlimited users on paid plans, no implementation fees, a 14-day free trial.
 
 ## Learn more
 

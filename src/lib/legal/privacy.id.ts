@@ -105,7 +105,7 @@ export const privacyId: LegalTranslationCopy = {
     {
       title: "12. Cookie",
       body: [
-        "Situs web menggunakan Google Analytics untuk mengukur kunjungan: halaman mana yang dibuka, dari mana, dan di jenis perangkat apa. Google memasang cookie analitik untuk itu dan memproses statistiknya atas nama kami; Google tidak menerima nama Anda atau apa pun yang Anda ketik di formulir. Aplikasi menggunakan cookie masuk (sign-in) yang dipasang oleh Clerk agar Anda tetap masuk. Keduanya tidak menggunakan cookie iklan. Situs web juga mengingat, selama kunjungan Anda saja, tautan kampanye yang Anda gunakan untuk datang (misalnya tag iklan), agar permintaan demo dapat menyebutkan kampanye mana yang membawanya; data itu hanya sampai kepada kami jika Anda mengirim permintaan demo.",
+        "Situs web menggunakan Google Analytics untuk mengukur kunjungan: halaman mana yang dibuka, dari mana, dan di jenis perangkat apa. Google memasang cookie analitik untuk itu dan memproses statistiknya atas nama kami; Google tidak menerima nama Anda atau apa pun yang Anda ketik di formulir. Aplikasi menggunakan cookie masuk (sign-in) yang dipasang oleh Clerk agar Anda tetap masuk. Keduanya tidak menggunakan cookie iklan. Situs web juga mengingat, selama kunjungan Anda saja, tautan kampanye yang Anda gunakan untuk datang (misalnya tag iklan), agar permintaan demo dapat menyebutkan kampanye mana yang membawanya; data itu hanya sampai kepada kami jika Anda mengirim permintaan demo. Halaman harga juga membaca perkiraan negara Anda dari koneksi Anda, hanya untuk membuka pada mata uang yang sesuai; data itu tidak disimpan.",
       ],
     },
     {

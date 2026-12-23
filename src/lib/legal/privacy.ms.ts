@@ -106,7 +106,7 @@ export const privacyMs: LegalTranslationCopy = {
     {
       title: "12. Kuki",
       body: [
-        "Laman web menggunakan Google Analytics untuk mengukur lawatan: halaman yang dibuka, dari mana, dan pada jenis peranti apa. Google menetapkan kuki analitik untuk tujuan ini dan memproses statistik bagi pihak kami; ia tidak menerima nama anda atau apa-apa yang anda taip dalam borang. Aplikasi menggunakan kuki log masuk yang ditetapkan oleh Clerk untuk memastikan anda kekal log masuk. Kedua-duanya tidak menggunakan kuki pengiklanan. Laman web juga mengingati, sepanjang lawatan anda sahaja, pautan kempen yang anda gunakan untuk tiba (contohnya teg iklan), supaya permintaan demo dapat menyatakan kempen mana yang membawanya; ia hanya sampai kepada kami jika anda menghantar permintaan demo.",
+        "Laman web menggunakan Google Analytics untuk mengukur lawatan: halaman yang dibuka, dari mana, dan pada jenis peranti apa. Google menetapkan kuki analitik untuk tujuan ini dan memproses statistik bagi pihak kami; ia tidak menerima nama anda atau apa-apa yang anda taip dalam borang. Aplikasi menggunakan kuki log masuk yang ditetapkan oleh Clerk untuk memastikan anda kekal log masuk. Kedua-duanya tidak menggunakan kuki pengiklanan. Laman web juga mengingati, sepanjang lawatan anda sahaja, pautan kempen yang anda gunakan untuk tiba (contohnya teg iklan), supaya permintaan demo dapat menyatakan kempen mana yang membawanya; ia hanya sampai kepada kami jika anda menghantar permintaan demo. Halaman harga juga membaca negara anggaran anda daripada sambungan anda, hanya untuk membuka pada mata wang yang sesuai; ia tidak disimpan.",
       ],
     },
     {
