@@ -33,11 +33,14 @@ function TierCard({ t, currency, badge }: { t: Tier; currency: Currency; badge?:
   );
 }
 
+/** The price list a visitor's country opens on; every other country keeps the page's own default. */
+const LOCAL_LIST: Record<string, Currency> = { QA: "qar", SA: "sar" };
+
 /**
  * The plan cards with the price list switch: US dollars for every market,
  * Saudi riyals for Saudi Arabia and Qatari riyals for Qatar. The list opens
- * on `initial`; a visitor connecting from Qatar is moved to the Qatari list
- * (unless they have already picked one), and any list is one click away.
+ * on `initial`; a visitor connecting from Qatar or Saudi Arabia is moved to
+ * their country's list (unless they have already picked one), and any list is one click away.
  */
 export function PricingGrid({ t, initial }: { t: Copy; initial: Currency }) {
   const [currency, setCurrency] = useState<Currency>(initial);
@@ -48,7 +51,8 @@ export function PricingGrid({ t, initial }: { t: Copy; initial: Currency }) {
     fetch("/api/country", { signal: ctrl.signal })
       .then((r) => (r.ok ? r.json() : null))
       .then((d: { country?: string } | null) => {
-        if (d?.country === "QA" && !picked.current) setCurrency("qar");
+        const local = d?.country ? LOCAL_LIST[d.country] : undefined;
+        if (local && !picked.current) setCurrency(local);
       })
       .catch(() => {});
     return () => ctrl.abort();
