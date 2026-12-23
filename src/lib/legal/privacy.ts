@@ -119,7 +119,7 @@ export const privacy: Record<Locale, LegalCopy> = {
       {
         title: "12. Cookies",
         body: [
-          "The website uses Google Analytics to measure visits: which pages are opened, from where, and on what kind of device. Google sets analytics cookies for this and processes the statistics for us; it does not receive your name or anything you type into a form. The application uses the sign-in cookies set by Clerk to keep you signed in. Neither uses advertising cookies. The website also remembers, for the length of your visit only, the campaign link you arrived by (for example an ad's tags), so that a demo request can say which campaign it came from; it reaches us only if you send a demo request.",
+          "The website uses Google Analytics to measure visits: which pages are opened, from where, and on what kind of device. Google sets analytics cookies for this and processes the statistics for us; it does not receive your name or anything you type into a form. The application uses the sign-in cookies set by Clerk to keep you signed in. Neither uses advertising cookies. The website also remembers, for the length of your visit only, the campaign link you arrived by (for example an ad's tags), so that a demo request can say which campaign it came from; it reaches us only if you send a demo request. The pricing page also reads your approximate country from your connection, only to open on the right currency; it is not stored.",
         ],
       },
       {
@@ -236,7 +236,7 @@ export const privacy: Record<Locale, LegalCopy> = {
       {
         title: "12. ملفات تعريف الارتباط",
         body: [
-          "يستخدم الموقع Google Analytics لقياس الزيارات: أي الصفحات تُفتح، ومن أين، وعلى أي نوع من الأجهزة. ويضع Google لذلك ملفات تعريف ارتباط للإحصاءات ويعالج الإحصاءات نيابة عنا، ولا يصله اسمك ولا ما تكتبه في أي نموذج. ويستخدم التطبيق ملفات تسجيل الدخول التي يضعها Clerk لإبقائك مسجّل الدخول. ولا يستخدم أيٌّ منهما ملفات إعلانية. ويتذكر الموقع كذلك، طوال زيارتك فقط، رابط الحملة الذي وصلتَ منه (كوسوم الإعلان مثلاً) ليبيّن طلب العرض أي حملة جاءت به؛ ولا يصلنا إلا إن أرسلتَ طلباً.",
+          "يستخدم الموقع Google Analytics لقياس الزيارات: أي الصفحات تُفتح، ومن أين، وعلى أي نوع من الأجهزة. ويضع Google لذلك ملفات تعريف ارتباط للإحصاءات ويعالج الإحصاءات نيابة عنا، ولا يصله اسمك ولا ما تكتبه في أي نموذج. ويستخدم التطبيق ملفات تسجيل الدخول التي يضعها Clerk لإبقائك مسجّل الدخول. ولا يستخدم أيٌّ منهما ملفات إعلانية. ويتذكر الموقع كذلك، طوال زيارتك فقط، رابط الحملة الذي وصلتَ منه (كوسوم الإعلان مثلاً) ليبيّن طلب العرض أي حملة جاءت به؛ ولا يصلنا إلا إن أرسلتَ طلباً. وتقرأ صفحة الأسعار كذلك بلدك التقريبي من اتصالك، لتفتح على العملة المناسبة فقط؛ ولا يُخزَّن.",
         ],
       },
       {
