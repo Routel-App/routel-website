@@ -488,10 +488,10 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
   "shipping-agency": {
     metaTitle: "Shipping agency software",
     metaDescription:
-      "Shipping agency on ROUTEL: port calls, import and export manifests, delivery orders and D&D on behalf of the line, and PDA/FDA, for Saudi Arabia, Malaysia and Indonesia.",
+      "Shipping agency on ROUTEL: port calls, import and export manifests, delivery orders and D&D on behalf of the line, and PDA/FDA, for Saudi Arabia, Malaysia, Indonesia and India.",
     headline: "Line agency, from the port call to the final disbursement account",
     lead: "Agency work turns on the vessel's port call, not on a booking. ROUTEL gives it its own backbone: the call and its manifests, delivery orders and demurrage on behalf of the line, and the port disbursement accounts, settled with the principal on the same finance core.",
-    stat: { value: "3", label: "countries from day one: Saudi Arabia, Malaysia and Indonesia" },
+    stat: { value: "4", label: "countries: Saudi Arabia, Malaysia, Indonesia and India" },
     figures: [
       { value: "2", label: "disbursement accounts per call: PDA, then FDA" },
       { value: "2", label: "manifests per call: import and export" },
@@ -544,10 +544,10 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     audience: [
       { title: "Line agencies", text: "Port calls, manifests and releases." },
       { title: "Port agents", text: "Disbursement accounts and principal statements." },
-      { title: "Groups across the region", text: "Saudi Arabia, Malaysia and Indonesia on one core." },
+      { title: "Groups across the region", text: "Saudi Arabia, Malaysia, Indonesia and India on one core." },
     ],
     faqs: [
-      { q: "Which countries?", a: "Saudi Arabia, Malaysia and Indonesia together, with each country's manifest format, port fees, currency and tax as settings." },
+      { q: "Which countries?", a: "Saudi Arabia, Malaysia, Indonesia and India together, with each country's manifest format, port fees, currency and tax as settings." },
       { q: "Which plan includes it?", a: "Carrier & Agencies, at $899 a month (⃁ 3,299 in Saudi Arabia)." },
     ],
   },
