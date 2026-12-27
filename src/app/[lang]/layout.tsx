@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import "@fontsource-variable/inter";
 import "@fontsource-variable/manrope";
 import "@fontsource-variable/jetbrains-mono";
@@ -80,6 +81,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
             </Script>
           </>
         ) : null}
+        <Analytics />
       </body>
     </html>
   );
